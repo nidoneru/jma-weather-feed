@@ -2,8 +2,8 @@ name: generate
 
 on:
   schedule:
-    # 05:43 / 11:43 / 17:43 JST
-    - cron: "43 20,2,8 * * *" # Runs at 20:43, 02:43 and 08:43 UTC
+    # 05:43 / 11:43 / 17:43 / 23:43 JST
+    - cron: "43 20,2,8,14 * * *" # Runs at 20:43, 02:43, 08:43 and 14:43 UTC
   workflow_dispatch:
 
 permissions:
