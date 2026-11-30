@@ -660,7 +660,7 @@ def main():
     (out / "index.html").write_text(render_index(area, grouped, sample, generated_str), encoding="utf-8")
     (out / "feeds.opml").write_text(render_opml(area, grouped), encoding="utf-8")
     for asset in ("favicon.png", "gcal-short-route.png"):
-        f = ROOT / asset
+        f = ROOT / "data" / asset
         if f.exists():
             shutil.copy(f, out / asset)
     print(f"generated {count} areas")
