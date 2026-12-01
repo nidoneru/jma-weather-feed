@@ -533,13 +533,13 @@ def render_index(area, grouped, sample, generated_str):
 <h2 class="sec">カレンダーへの登録（Google カレンダー）</h2>
 <section class="card">
 <ol>
-<li>下の<a href="#areas">「地点一覧」</a>で、自分の地域の「iCal」の URL をコピーします</li>
-<li><a href="https://calendar.google.com/">Google カレンダー</a>の画面左側にある「他のカレンダー」の「＋」から「URLで追加」を選んで登録します</li>
-<li>Google 側との同期が終了すると、スマホ側のカレンダーにも自動で表示されます</li>
+<li>下の<a href="#areas">「地点一覧」</a>で、自分の地域の「iCal」の URL をコピーします。</li>
+<li><a href="https://calendar.google.com/">Google カレンダー</a>の画面左側にある「他のカレンダー」の「＋」から「URLで追加」を選んで登録します。</li>
+<li>Google 側との同期が終了すると、スマホ側のカレンダーにも自動で表示されます。</li>
 </ol>
 <p><img class="figure" src="gcal-short-route.png" alt="Google カレンダーで「他のカレンダー」の「＋」を押し、「URLで追加」を選んで、URL を貼り付ける手順の図"></p>
 <ol start="4">
-<li>URLの登録は、パソコンのブラウザからのみ行えます。スマホの Google カレンダーアプリからは登録できません</li>
+<li>URLの登録は、パソコンのブラウザからのみ行えます。スマホの Google カレンダーアプリからは登録できません。</li>
 </ol>
 <p class="small">スマホしかない場合は、ブラウザで PC 版サイトを表示すれば同じ画面で登録できます。</p>
 <ul class="small note-list">
@@ -553,8 +553,8 @@ def render_index(area, grouped, sample, generated_str):
 <h2 class="sec">RSS リーダーへの登録</h2>
 <section class="card">
 <ul>
-<li>1地点だけなら、その地点の「RSS」リンクをリーダーに登録します</li>
-<li>まとめて登録するなら、<a href="feeds.opml">OPML ファイル</a>をリーダーに読み込ませます（予報区ごとのフォルダで入ります）</li>
+<li>1地点だけなら、その地点の「RSS」リンクをリーダーに登録します。</li>
+<li>まとめて登録するなら、<a href="feeds.opml">OPML ファイル</a>をリーダーに読み込ませます（予報区ごとのフォルダで入ります）。</li>
 </ul>
 </section>
 <h2 class="sec">出典と免責</h2>
