@@ -554,7 +554,7 @@ def render_index(area, grouped, sample, generated_str):
 <section class="card">
 <ul>
 <li>1地点だけなら、その地点の「RSS」リンクをリーダーに登録します。</li>
-<li>まとめて登録するなら、<a href="feeds.opml">OPML ファイル</a>をリーダーに読み込ませます（予報区ごとのフォルダで入ります）。</li>
+<li>まとめて登録するなら、<a href="jma-weather-feed.opml">OPML ファイル</a>をリーダーに読み込ませます（予報区ごとのフォルダで入ります）。</li>
 </ul>
 </section>
 <h2 class="sec">出典と免責</h2>
@@ -658,7 +658,7 @@ def main():
                 render_json(code, name, office_name, days, generated_str), encoding="utf-8")
             count += 1
     (out / "index.html").write_text(render_index(area, grouped, sample, generated_str), encoding="utf-8")
-    (out / "feeds.opml").write_text(render_opml(area, grouped), encoding="utf-8")
+    (out / "jma-weather-feed.opml").write_text(render_opml(area, grouped), encoding="utf-8")
     for asset in ("favicon.png", "gcal-short-route.png"):
         f = ROOT / "data" / asset
         if f.exists():
