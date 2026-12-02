@@ -613,7 +613,7 @@ def render_opml(area, grouped):
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<opml version="2.0"><head><title>天気予報フィード</title></head>'
-        f'<body><outline text="天気予報フィード">{"".join(offices)}</outline></body></opml>\n'
+        f'<body>{"".join(offices)}</body></opml>\n'
     )
 
 
