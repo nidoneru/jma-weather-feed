@@ -556,6 +556,8 @@ def render_index(area, grouped, sample, generated_str):
 <li>1地点だけなら、その地点の「RSS」リンクをリーダーに登録します。</li>
 <li>まとめて登録するなら、<a href="jma-weather-feed.opml">OPML ファイル</a>をリーダーに読み込ませます（予報区ごとのフォルダで入ります）。</li>
 </ul>
+<p>OPML ファイルの URL：<a href="https://nidoneru.github.io/jma-weather-feed/jma-weather-feed.opml">https://nidoneru.github.io/jma-weather-feed/jma-weather-feed.opml</a></p>
+<p class="small">※ ファイルとして保存する場合は、パソコンでは右クリック、スマホでは長押しのメニューから、リンク先を保存する項目を選んでください。</p>
 </section>
 <h2 class="sec">出典と免責</h2>
 <section class="card">
