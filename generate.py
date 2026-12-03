@@ -615,6 +615,12 @@ def render_index(area, grouped, sample, generated_str):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>天気予報フィード</title>
 <meta name="description" content="気象庁の天気予報を、全国142地点ごとに iCal・RSS・JSON で配布するフィードです。短期予報と週間予報を統合した7日分を、Google カレンダーや Outlook カレンダー、RSS リーダーで受け取れます。">
+<meta property="og:title" content="天気予報フィード">
+<meta property="og:description" content="気象庁の天気予報を、全国142地点ごとに iCal・RSS・JSON で配布するフィードです。短期予報と週間予報を統合した7日分を、Google カレンダーや Outlook カレンダー、RSS リーダーで受け取れます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nidoneru.github.io/jma-weather-feed/">
+<meta property="og:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>{INDEX_CSS}</style>
 <script data-goatcounter="https://jma-weather-feed.goatcounter.com/count"
@@ -762,7 +768,7 @@ def main():
             count += 1
     (out / "index.html").write_text(render_index(area, grouped, sample, generated_str), encoding="utf-8")
     (out / "jma-weather-feed.opml").write_text(render_opml(area, grouped), encoding="utf-8")
-    for asset in ("favicon.png", "gcal-short-route.png"):
+    for asset in ("favicon.png", "gcal-short-route.png", "ogp.png"):
         f = ROOT / "data" / asset
         if f.exists():
             shutil.copy(f, out / asset)
