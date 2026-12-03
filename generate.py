@@ -697,6 +697,7 @@ def render_index(area, grouped, sample, generated_str):
 <ul>
 <li><a href="https://www.jma.go.jp/bosai/forecast/">週間天気予報</a>：全国の予報の一覧表</li>
 <li><a href="https://www.data.jma.go.jp/cpd/twoweek/">2週間気温予報と早期天候情報</a>：2週間先までの気温の見通しと、著しい高温・低温の見通しを解説</li>
+<li><a href="https://www.jma.go.jp/jma/kishou/know/kurashi/shukan_saibun.html">季節細分</a>：週間天気予報の区域を、季節によって細分する仕組みを解説</li>
 <li><a href="https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html">予報用語</a>：「時々」「一時」など、天気予報で使う言葉の意味を解説</li>
 <li><a href="https://www.data.jma.go.jp/developer/index.html">気象庁情報カタログ</a>：気象庁が配信しているデータの一覧</li>
 <li><a href="https://xml.kishou.go.jp/tec_material.html">防災情報XMLの技術資料</a>：気象庁が配信するXML電文の仕様資料</li>
