@@ -114,6 +114,7 @@ def parse_forecasts(area):
     short = {}   # area_code -> {weather:{date:code}, wind:{date:str}, pops:{date:[(label,int)]}, temps:{point:{date:(min,max)}}}
     weekly = {}  # weekly_code -> {weather:{date:(code,pop)}}
     wtemps = {}  # point_code -> {date:(min,max)}（週間予報の気温。短期の3日目の補完にも使う）
+    files_info = []  # ファイルごとの区域構成（週間区域の対応づけ導出用）
     for oc in area["offices"]:
         try:
             fc = fetch_json(FORECAST.format(oc))
@@ -148,6 +149,12 @@ def parse_forecasts(area):
                 if slot is None:
                     continue
                 short.setdefault("__temps__", {}).setdefault(pc, {}).setdefault(dstr(td), {})[slot] = iv
+        files_info.append({
+            "office": oc,
+            "file_c10": [a["area"]["code"] for a in ts[0]["areas"]],
+            "wareas": [(a["area"]["code"], a["area"]["name"]) for a in rep_w["timeSeries"][0]["areas"]],
+            "wpoints": [a["area"]["code"] for a in rep_w["timeSeries"][1]["areas"]],
+        })
         tw = rep_w["timeSeries"]
         wdates = [dstr(d) for d in tw[0]["timeDefines"]]
         for a in tw[0]["areas"]:
@@ -160,7 +167,95 @@ def parse_forecasts(area):
             for d, mn, mx in zip(tdates, a.get("tempsMin", []), a.get("tempsMax", [])):
                 wtemps.setdefault(pc, {})[d] = (to_int(mn), to_int(mx))
     temps_all = short.pop("__temps__", {})
-    return short, weekly, temps_all, wtemps
+    return short, weekly, temps_all, wtemps, files_info
+
+
+def _norm_area_name(name):
+    # 区域名の照合用に整える: 括弧書きを除き、末尾の「地方」を落とす
+    name = re.sub(r"（[^）]*）", "", name)
+    return name[:-2] if name.endswith("地方") else name
+
+
+def apply_derived_weekly(data, area, files_info):
+    """週間予報の区域対応を、その日の実データから導いて data に反映する。
+
+    対応づけは区域名を手がかりに行う（コード一致→「・」での分解→共通の接頭辞→残り全部）。
+    ファイル単位で「全区域が過不足なく対応づく」ことを検証し、崩れたファイルは
+    静的な対応表（data.weekly_areas の初期値）の分を使う。検証結果は標準エラーへ出す。
+    """
+    c10 = area["class10s"]
+    effective = {k: dict(v) for k, v in data.weekly_areas.items()}
+    derived_files = fallback_files = 0
+    for info in files_info:
+        file_c10 = info["file_c10"]
+        wareas = info["wareas"]
+        by_norm = {}
+        for c in file_c10:
+            by_norm.setdefault(_norm_area_name(c10[c]["name"]), c)
+        claimed = {}   # class10 -> wcode
+        cover = {}     # wcode -> [class10]
+        def claim(wcode, codes):
+            cover[wcode] = list(codes)
+            for c in codes:
+                claimed[c] = wcode
+        rest = []
+        for wcode, wname in wareas:
+            if wcode in file_c10:
+                claim(wcode, [wcode])
+            else:
+                rest.append((wcode, wname))
+        rest2 = []
+        for wcode, wname in rest:
+            parts = [_norm_area_name(p) for p in _norm_area_name(wname).split("・")]
+            if all(p in by_norm for p in parts) and not any(by_norm[p] in claimed for p in parts):
+                claim(wcode, [by_norm[p] for p in parts])
+            else:
+                rest2.append((wcode, wname))
+        rest3 = []
+        for wcode, wname in rest2:
+            n = _norm_area_name(wname)
+            hits = [c for c in file_c10
+                    if c not in claimed and _norm_area_name(c10[c]["name"]) != n
+                    and _norm_area_name(c10[c]["name"]).startswith(n)]
+            if len(hits) >= 2:
+                claim(wcode, hits)
+            else:
+                rest3.append((wcode, wname))
+        if len(rest3) == 1:
+            wcode, _ = rest3[0]
+            left = [c for c in file_c10 if c not in claimed]
+            if left:
+                claim(wcode, left)
+                rest3 = []
+        ok = (not rest3 and len(claimed) == len(file_c10)
+              and all(w in cover for w, _ in wareas))
+        if not ok:
+            fallback_files += 1
+            print(f"WARN weekly derivation failed for {info['office']}; using static table", file=sys.stderr)
+            continue
+        derived_files += 1
+        for wcode, w in list(effective.items()):
+            if any(a in file_c10 for a in w["areas"]):
+                del effective[wcode]
+        wpoints = info["wpoints"]
+        for wcode, wname in wareas:
+            codes = cover[wcode]
+            pts = []
+            for c in sorted(codes):
+                hit = [pc for pc in wpoints if data.points.get(pc, {}).get("area") == c]
+                if hit:
+                    pts = [hit[0]]
+                    break
+            effective[wcode] = {
+                "areas": codes, "name": wname,
+                "office": c10[codes[0]]["parent"], "points": pts,
+            }
+    data.weekly_areas = effective
+    data.area_weekly = {}
+    for wcode, w in effective.items():
+        for a in w["areas"]:
+            data.area_weekly[a] = wcode
+    print(f"weekly areas: derived {derived_files} files, fallback {fallback_files} files", file=sys.stderr)
 
 
 def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
@@ -638,7 +733,8 @@ def main():
 
     data = Data()
     area = fetch_json(AREA_JSON)
-    short, weekly, temps_all, wtemps = parse_forecasts(area)
+    short, weekly, temps_all, wtemps, files_info = parse_forecasts(area)
+    apply_derived_weekly(data, area, files_info)
 
     grouped = []
     for oc in sorted(area["offices"]):
