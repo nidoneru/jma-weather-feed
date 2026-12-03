@@ -224,3 +224,6 @@
 - [x] OGP 画像は本人が作る予定だったが、2026-12-03 に Muse の試作 D 案（空色グラデーション＋シマエナガ＋形式ピル）を本人がそのまま採用。ピル（iCal／RSS／JSON）は行全体をテキスト領域の中央に寄せ、各ラベルもピルの縦横中央に配置し、URL の行も同じ中心で中央揃えにした（本人の調整指示）。ファイルは ~/workspace/weather-ogp/ogp-weather-d.png（生成スクリプト build_ogp2.py）
 - [x] generate.py に og:title／og:description／og:type／og:url／og:image と twitter:card（summary_large_image）を追加し、ogp.png を data/ からのコピー対象に追加。ローカル生成で index.html へのタグ混入と ogp.png のコピーを確認して push
 - [x] data/ogp.png はブラウザ経由で repo に追加（差し替えコミット 07b5160）。反映は push 後の次回生成から
+
+## §29 参考リンクに「季節細分」を追加（2026-12-03）
+- [x] 本人指示で、サイトの参考リンク（気象庁）の「予報用語」の上に「季節細分」を追加。リンク先は気象庁「季節細分について」（https://www.jma.go.jp/jma/kishou/know/kurashi/shukan_saibun.html ）、説明文は「週間天気予報の区域を、季節によって細分する仕組みを解説」。参考リンクは全6件になった。generate.py を push 済み、反映は次回生成から
