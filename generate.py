@@ -58,6 +58,11 @@ _FMT_TOKENS = sorted(
 _FMT_KA = re.compile(r"(晴れ|くもり|雨|雪|霧|霧雨|みぞれ)か(晴れ|くもり|雨|雪|霧雨|雷雨|みぞれ)")
 
 
+def format_wind_text(t):
+    # 風の文のつなぎの「後」を「のち」に置換（「後」は単独の要素として現れる）
+    return " ".join("のち" if tok == "後" else tok for tok in t.split(" "))
+
+
 def format_weather_text(t):
     # 1. つなぎの「後」を「のち」に置換（直後が天気の語で始まる場合のみ。「午後」は対象外）
     t = re.sub(r"後(?=[く晴雨雪み時一])", "のち", t)
@@ -122,7 +127,7 @@ def parse_forecasts(area):
             for d, c in zip(dates0, a.get("weatherCodes", [])):
                 e["weather"][d] = c
             for d, w in zip(dates0, a.get("winds", [])):
-                e["wind"][d] = w.replace("　", " ").strip()
+                e["wind"][d] = format_wind_text(w.replace("　", " ").strip())
         for a in ts[1]["areas"]:
             e = short.setdefault(a["area"]["code"], {"weather": {}, "wind": {}, "pops": {}, "temps": {}})
             for td, v in zip(ts[1]["timeDefines"], a.get("pops", [])):
