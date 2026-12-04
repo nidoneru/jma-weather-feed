@@ -675,15 +675,6 @@ def render_index(area, grouped, sample, generated_str):
 {region_index}
 </section>
 {''.join(region_sections)}
-<h2 class="sec">お問い合わせ</h2>
-<section class="card">
-<ul>
-<li>フォーム：<a href="{FORM_URL}">Google フォーム</a></li>
-<li>メール：<span id="contact-mail"><noscript>aegithaloscaudatusjaponicus<svg class="at" viewBox="0 0 60 60" aria-hidden="true"><text x="2" y="46" font-size="50" fill="currentColor">@</text></svg>duck.com</noscript></span></li>
-<li><a href="{ISSUES_URL}">GitHub Issues</a></li>
-</ul>
-<p class="small">個人で運営しているため、返信にお時間をいただく場合があります。</p>
-</section>
 <h2 class="sec">用語解説</h2>
 <section class="card">
 <p><strong>iCal</strong>：カレンダーアプリで予定をやり取りするための形式。このサイトでは天気予報を予定の形で配布していて、URL を登録するとカレンダーに予報が表示される。</p>
@@ -702,6 +693,15 @@ def render_index(area, grouped, sample, generated_str):
 <li><a href="https://www.data.jma.go.jp/developer/index.html">気象庁情報カタログ</a>：気象庁が配信しているデータの一覧</li>
 <li><a href="https://xml.kishou.go.jp/tec_material.html">防災情報XMLの技術資料</a>：気象庁が配信するXML電文の仕様資料</li>
 </ul>
+</section>
+<h2 class="sec">お問い合わせ</h2>
+<section class="card">
+<ul>
+<li>フォーム：<a href="{FORM_URL}">Google フォーム</a></li>
+<li>メール：<span id="contact-mail"><noscript>aegithaloscaudatusjaponicus<svg class="at" viewBox="0 0 60 60" aria-hidden="true"><text x="2" y="46" font-size="50" fill="currentColor">@</text></svg>duck.com</noscript></span></li>
+<li><a href="{ISSUES_URL}">GitHub Issues</a></li>
+</ul>
+<p class="small">個人で運営しているため、返信にお時間をいただく場合があります。</p>
 </section>
 <script>(function(){{var u=['aegithalos','caudatus','japonicus'].join('');var a=u+String.fromCharCode(64)+['duck','com'].join('.');var s=document.getElementById('contact-mail');var l=document.createElement('a');l.href='mailto:'+a;l.textContent=a;s.textContent='';s.appendChild(l);}})();</script>
 </main>
