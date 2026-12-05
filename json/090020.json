@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "090020",
+  "name": "北部",
+  "office": "栃木県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "北の風 日中 北東の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 70
+    },
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "大田原",
+     "min": 6,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "北の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "宇都宮",
+     "min": 11,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "宇都宮",
+     "min": 11,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "宇都宮",
+     "min": 9,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "宇都宮",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "宇都宮",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  }
+ ]
+}

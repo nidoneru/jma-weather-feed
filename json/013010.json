@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "013010",
+  "name": "網走地方",
+  "office": "網走・北見・紋別地方"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北の風 のち 西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": "南西の風 日中 北東の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 10
+    },
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -6,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北の風 のち 北東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -4,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -6,
+     "max": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -7,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -8,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "網走",
+     "min": -8,
+     "max": -1
+    }
+   ]
+  }
+ ]
+}

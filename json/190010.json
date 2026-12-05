@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "190010",
+  "name": "中・西部",
+  "office": "山梨県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "北西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "北西の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 70
+    },
+    {
+     "slot": "6-12時",
+     "value": 60
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 8,
+     "max": 19
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "北西の風 のち 南東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 11,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 13,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 9,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "甲府",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  }
+ ]
+}

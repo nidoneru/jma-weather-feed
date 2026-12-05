@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "100020",
+  "name": "北部",
+  "office": "群馬県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "北の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "北の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 80
+    },
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 5,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "南の風 のち 南東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 8,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 5,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 4,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 3,
+     "max": 9
+    }
+   ]
+  }
+ ]
+}

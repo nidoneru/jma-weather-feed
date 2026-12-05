@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "030020",
+  "name": "沿岸北部",
+  "office": "岩手県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "北東の風 のち 西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": "西の風 のち 北の風 海上 では のち 北の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 50
+    },
+    {
+     "slot": "6-12時",
+     "value": 30
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 6,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": "北の風 のち 東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 3,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 3,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "206",
+   "weather": "くもり一時雨か雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 2,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "206",
+   "weather": "くもり一時雨か雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 1,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "宮古",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  }
+ ]
+}

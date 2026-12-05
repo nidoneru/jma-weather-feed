@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "390030",
+  "name": "西部",
+  "office": "高知県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "西の風 のち 南西の風 やや強く 幡多 では のち 南西の風 強く",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "南西の風 やや強く 幡多 では 南西の風 強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 40
+    },
+    {
+     "slot": "6-12時",
+     "value": 80
+    },
+    {
+     "slot": "12-18時",
+     "value": 60
+    },
+    {
+     "slot": "18-24時",
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "清水",
+     "min": 20,
+     "max": 22
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "南西の風 やや強く",
+   "pops": [],
+   "temps": [
+    {
+     "point": "高知",
+     "min": 18,
+     "max": 24
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "高知",
+     "min": 17,
+     "max": 23
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "高知",
+     "min": 13,
+     "max": 19
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "高知",
+     "min": 13,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "高知",
+     "min": 12,
+     "max": 18
+    }
+   ]
+  }
+ ]
+}

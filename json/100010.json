@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "100010",
+  "name": "南部",
+  "office": "群馬県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "南東の風 のち 北西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": "北西の風 日中 南東の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 60
+    },
+    {
+     "slot": "6-12時",
+     "value": 30
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 10,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "南東の風 のち 西の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 11,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 12,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 9,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 8,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "前橋",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  }
+ ]
+}

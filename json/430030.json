@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "430030",
+  "name": "天草・芦北地方",
+  "office": "熊本県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "南の風 のち やや強く",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "300",
+   "weather": "雨",
+   "wind": "南西の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 90
+    },
+    {
+     "slot": "6-12時",
+     "value": 90
+    },
+    {
+     "slot": "12-18時",
+     "value": 90
+    },
+    {
+     "slot": "18-24時",
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "牛深",
+     "min": 20,
+     "max": 22
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "300",
+   "weather": "雨",
+   "wind": "西の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "熊本",
+     "min": 19,
+     "max": 21
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "熊本",
+     "min": 15,
+     "max": 21
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "熊本",
+     "min": 14,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "熊本",
+     "min": 12,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "熊本",
+     "min": 10,
+     "max": 17
+    }
+   ]
+  }
+ ]
+}

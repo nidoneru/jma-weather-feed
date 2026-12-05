@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "210010",
+  "name": "美濃地方",
+  "office": "岐阜県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "214",
+   "weather": "くもり のち 雨",
+   "wind": "南の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "302",
+   "weather": "雨 時々止む",
+   "wind": "北の風 のち 西の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 90
+    },
+    {
+     "slot": "6-12時",
+     "value": 80
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 12,
+     "max": 19
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": "南の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 13,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 14,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 12,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 11,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "岐阜",
+     "min": 9,
+     "max": 16
+    }
+   ]
+  }
+ ]
+}

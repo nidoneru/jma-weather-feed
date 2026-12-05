@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "017020",
+  "name": "檜山地方",
+  "office": "渡島・檜山地方"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北西の風 のち 東の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": "北東の風 日中 北の風 檜山奥尻島 では 北の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 0
+    },
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": [
+    {
+     "point": "江差",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "281",
+   "weather": "くもり のち 雪か雨",
+   "wind": "東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -1,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり一時雪か雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": 1,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -2,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -2,
+     "max": 4
+    }
+   ]
+  }
+ ]
+}

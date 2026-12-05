@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "020030",
+  "name": "三八上北",
+  "office": "青森県"
+ },
+ "generated": "2026年12月5日 20時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "wind": "西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "西の風 のち 北の風 海上 では 北の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 20
+    },
+    {
+     "slot": "6-12時",
+     "value": 30
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 2,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北の風 のち 東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 3,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "weekly",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 4,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり一時雪か雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 2,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり一時雪か雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "八戸",
+     "min": 1,
+     "max": 6
+    }
+   ]
+  }
+ ]
+}

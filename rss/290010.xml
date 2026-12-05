@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 北部</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><description>気象庁の天気予報（北部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 20:11:36 +0900</lastBuildDate><item><title>北部 12月5日（土）晴れ のち くもり 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261205</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ のち くもり
+降水確率：18-24時 20%
+風：北の風 のち 南の風
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月6日（日）雨 時々止む 19℃｜15℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261206</guid><pubDate>Sun, 06 Dec 2026 05:00:00 +0900</pubDate><description>天気：雨 時々止む
+降水確率：0-6時 50%｜6-12時 80%｜12-18時 70%｜18-24時 60%
+風：南西の風 のち 西の風
+気温：奈良 最高19℃ 最低15℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月7日（月）くもり 時々 雨 22℃｜14℃</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261207</guid><pubDate>Mon, 07 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨
+風：北の風
+気温：奈良 最高22℃ 最低14℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月8日（火）くもり 一時 雨 19℃｜12℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261208</guid><pubDate>Tue, 08 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：60%
+気温：奈良 最高19℃ 最低12℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月9日（水）くもり 16℃｜10℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261209</guid><pubDate>Wed, 09 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：奈良 最高16℃ 最低10℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月10日（木）くもり 一時 雨 15℃｜9℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261210</guid><pubDate>Thu, 10 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：奈良 最高15℃ 最低9℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item><item><title>北部 12月11日（金）くもり 時々 晴れ 15℃｜8℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#290010</link><guid isPermaLink="false">290010-20261211</guid><pubDate>Fri, 11 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：奈良 最高15℃ 最低8℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月5日 20時11分</description></item></channel></rss>
