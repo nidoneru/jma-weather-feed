@@ -69,12 +69,14 @@ def format_weather_text(t):
     # 2. 「で〜を伴う」の形は無区切りのまま
     if "を伴う" in t:
         return t
-    # 3. 「か」を含む形は、「のち」の前後だけ区切る（「昼頃から」等の「から」は対象外）
-    if _FMT_KA.search(t):
-        return t.replace("のち", " のち ").strip() if "のち" in t else t
-    # 4. それ以外は全要素を半角スペースで区切る（「時々止む」等の述語は1塊）
+    # 3. 全要素を半角スペースで区切る（「時々止む」等の述語は1塊、「雪か雨」等の「か」の組も1塊。2026-12-06 に「か」の組の外側も区切る形へ変更）
     toks, i = [], 0
     while i < len(t):
+        m = _FMT_KA.match(t, i)
+        if m:
+            toks.append(m.group(0))
+            i = m.end()
+            continue
         for tok in _FMT_TOKENS:
             if t.startswith(tok, i):
                 toks.append(tok)
