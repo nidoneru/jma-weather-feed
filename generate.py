@@ -694,6 +694,7 @@ def render_index(area, grouped, sample, generated_str):
 <li><a href="https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html">予報用語</a>：「時々」「一時」など、天気予報で使う言葉の意味を解説</li>
 <li><a href="https://www.data.jma.go.jp/developer/index.html">気象庁情報カタログ</a>：気象庁が配信しているデータの一覧</li>
 <li><a href="https://xml.kishou.go.jp/tec_material.html">防災情報XMLの技術資料</a>：気象庁が配信するXML電文の仕様資料</li>
+<li><a href="https://www.jma.go.jp/jma/menu/social_info.html">気象庁ソーシャルメディアアカウントについて</a>：公式アカウントの一覧と運用ポリシー</li>
 </ul>
 </section>
 <h2 class="sec">お問い合わせ</h2>
