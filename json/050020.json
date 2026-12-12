@@ -1,0 +1,153 @@
+{
+ "area": {
+  "code": "050020",
+  "name": "内陸",
+  "office": "秋田県"
+ },
+ "generated": "2026年12月13日 2時21分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-12",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "西の風 のち 北西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 30
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北西の風 日中 西の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 20
+    },
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "横手",
+     "min": 1,
+     "max": 6
+    },
+    {
+     "point": "鷹巣",
+     "min": 0,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "秋田",
+     "min": 0,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "秋田",
+     "min": 0,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "秋田",
+     "min": 1,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "秋田",
+     "min": 2,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "weatherCode": "206",
+   "weather": "くもり 一時 雨か雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "秋田",
+     "min": 2,
+     "max": 9
+    }
+   ]
+  }
+ ]
+}

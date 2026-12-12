@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 南部</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><description>気象庁の天気予報（南部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 02:21:47 +0900</lastBuildDate><item><title>南部 12月12日（土）晴れ 0%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261212</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ
+降水確率：18-24時 0%
+風：北の風
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月13日（日）くもり 12℃｜2℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261213</guid><pubDate>Sun, 13 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：0-6時 0%｜6-12時 10%｜12-18時 20%｜18-24時 40%
+風：北の風 日中 南の風
+気温：飯田 最高12℃ 最低2℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月14日（月）雨 のち くもり 7℃｜1℃</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261214</guid><pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate><description>天気：雨 のち くもり
+風：北の風
+気温：松本 最高7℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月15日（火）晴れ 時々 くもり 7℃｜1℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261215</guid><pubDate>Tue, 15 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：松本 最高7℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月16日（水）くもり 時々 晴れ 8℃｜0℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261216</guid><pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：松本 最高8℃ 最低0℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月17日（木）くもり 一時 雨 9℃｜2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261217</guid><pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：松本 最高9℃ 最低2℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月18日（金）くもり 11℃｜1℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#200030</link><guid isPermaLink="false">200030-20261218</guid><pubDate>Fri, 18 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：松本 最高11℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item></channel></rss>

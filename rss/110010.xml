@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 南部</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><description>気象庁の天気予報（南部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 02:21:47 +0900</lastBuildDate><item><title>南部 12月12日（土）くもり のち 晴れ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261212</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり のち 晴れ
+降水確率：18-24時 20%
+風：北の風
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月13日（日）くもり のち 一時 雨 12℃｜4℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261213</guid><pubDate>Sun, 13 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり のち 一時 雨
+降水確率：0-6時 0%｜6-12時 10%｜12-18時 20%｜18-24時 50%
+風：北の風
+気温：さいたま 最高12℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月14日（月）くもり 時々 雨 9℃｜5℃</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261214</guid><pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨
+風：北の風
+気温：熊谷 最高9℃ 最低5℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月15日（火）晴れ 時々 くもり 10℃｜3℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261215</guid><pubDate>Tue, 15 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：熊谷 最高10℃ 最低3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月16日（水）くもり 時々 晴れ 12℃｜1℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261216</guid><pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：熊谷 最高12℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月17日（木）くもり 一時 雨 10℃｜3℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261217</guid><pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：60%
+気温：熊谷 最高10℃ 最低3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>南部 12月18日（金）くもり 時々 晴れ 16℃｜6℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#110010</link><guid isPermaLink="false">110010-20261218</guid><pubDate>Fri, 18 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：熊谷 最高16℃ 最低6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item></channel></rss>

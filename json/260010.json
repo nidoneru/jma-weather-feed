@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "260010",
+  "name": "南部",
+  "office": "京都府"
+ },
+ "generated": "2026年12月13日 2時21分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-12",
+   "kind": "short",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "wind": "北の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "short",
+   "weatherCode": "212",
+   "weather": "くもり のち 一時 雨",
+   "wind": "北東の風",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 8,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "北の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 6,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 5,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "京都",
+     "min": 8,
+     "max": 15
+    }
+   ]
+  }
+ ]
+}

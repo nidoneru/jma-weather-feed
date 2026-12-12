@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 筑後地方</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><description>気象庁の天気予報（筑後地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 02:21:47 +0900</lastBuildDate><item><title>筑後地方 12月12日（土）晴れ 0%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261212</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ
+降水確率：18-24時 0%
+風：北の風
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月13日（日）くもり のち 雨 14℃｜8℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261213</guid><pubDate>Sun, 13 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり のち 雨
+降水確率：0-6時 0%｜6-12時 20%｜12-18時 80%｜18-24時 80%
+風：北東の風 のち 北の風
+気温：久留米 最高14℃ 最低8℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月14日（月）くもり 時々 雨 16℃｜11℃</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261214</guid><pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨
+風：北の風
+気温：福岡 最高16℃ 最低11℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月15日（火）晴れ 時々 くもり 14℃｜9℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261215</guid><pubDate>Tue, 15 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：福岡 最高14℃ 最低9℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月16日（水）くもり 一時 雨 14℃｜9℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261216</guid><pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：福岡 最高14℃ 最低9℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月17日（木）くもり 一時 雨 16℃｜10℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261217</guid><pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：70%
+気温：福岡 最高16℃ 最低10℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>筑後地方 12月18日（金）くもり 時々 晴れ 15℃｜9℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#400040</link><guid isPermaLink="false">400040-20261218</guid><pubDate>Fri, 18 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：福岡 最高15℃ 最低9℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item></channel></rss>

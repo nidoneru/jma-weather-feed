@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 北部</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><description>気象庁の天気予報（北部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 02:21:47 +0900</lastBuildDate><item><title>北部 12月12日（土）晴れ 0%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261212</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ
+降水確率：18-24時 0%
+風：北西の風 のち 西の風
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月13日（日）くもり のち 雨 14℃｜9℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261213</guid><pubDate>Sun, 13 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり のち 雨
+降水確率：0-6時 10%｜6-12時 10%｜12-18時 50%｜18-24時 80%
+風：北の風
+気温：徳島 最高14℃ 最低9℃｜池田 最高12℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月14日（月）雨 のち くもり 15℃｜10℃</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261214</guid><pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate><description>天気：雨 のち くもり
+風：北の風 のち 北西の風 やや強く
+気温：徳島 最高15℃ 最低10℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月15日（火）晴れ 時々 くもり 12℃｜8℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261215</guid><pubDate>Tue, 15 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：徳島 最高12℃ 最低8℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月16日（水）くもり 12℃｜7℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261216</guid><pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：徳島 最高12℃ 最低7℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月17日（木）くもり 時々 雨 15℃｜8℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261217</guid><pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨
+降水確率：70%
+気温：徳島 最高15℃ 最低8℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item><item><title>北部 12月18日（金）くもり 15℃｜9℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#360010</link><guid isPermaLink="false">360010-20261218</guid><pubDate>Fri, 18 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：徳島 最高15℃ 最低9℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月13日 2時21分</description></item></channel></rss>

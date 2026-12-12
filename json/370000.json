@@ -1,0 +1,148 @@
+{
+ "area": {
+  "code": "370000",
+  "name": "香川県",
+  "office": "香川県"
+ },
+ "generated": "2026年12月13日 2時21分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-12",
+   "kind": "short",
+   "weatherCode": "100",
+   "weather": "晴れ",
+   "wind": "西の風",
+   "pops": [
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": []
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "short",
+   "weatherCode": "214",
+   "weather": "くもり のち 雨",
+   "wind": "東の風 のち 北東の風 海上 では 北東の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 10
+    },
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 8,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "東の風 のち 北東の風",
+   "pops": [],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 10,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 7,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "高松",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  }
+ ]
+}
