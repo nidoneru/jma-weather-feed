@@ -300,10 +300,14 @@ def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
                         temps.append((data.points[pc]["name"], t[0], t[1]))
                 if temps:
                     tt = temps[0]
+            pop = max((v for _, v in slots), default=None)
+            if pop is None and d in w["weather"]:
+                # 短期の降水確率は明後日分がない。週間予報の値で補う
+                pop = w["weather"][d][1]
             days.append({
                 "date": d, "kind": "short", "code": code, "weather": data.weather_text(code),
                 "wind": s["wind"].get(d, ""), "slots": slots,
-                "pop": max((v for _, v in slots), default=None),
+                "pop": pop,
                 "temps": temps, "title_temps": tt,
             })
         else:
