@@ -635,7 +635,7 @@ def render_index(area, grouped, sample, generated_str):
 <body>
 <main>
 <h1>天気予報フィード</h1>
-<p class="lead">気象庁が発表する天気予報を、一次細分区域（全国142地点）ごとに iCal・RSS・JSON で配布しています。短期予報（今日〜明後日）と週間予報を統合した7日分です（表示は短期優先）。</p>
+<p class="lead">気象庁が発表する天気予報（5時・11時・17時更新）を、一次細分区域（全国142地点）ごとに iCal・RSS・JSON で配布しています。短期予報（今日〜明後日）と週間予報を統合した7日分です（表示は短期優先）。</p>
 <h2 class="sec">更新日時</h2>
 <section class="card">
 <p class="updated-when">{generated_str}</p>
