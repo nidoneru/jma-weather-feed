@@ -15,8 +15,8 @@
 ## 仕組み
 
 - `generate.py` が気象庁の予報 JSON（府県予報区ごと）を取得し、区域ごとに再構成します。
-- 天気の文言は天気コード表（`data/weather_codes.json`）から組み立てます。気温の地点と区域の対応は `data/points.json`、週間予報の区域の対応は `data/weekly_areas.json` にあります。
-- 生成は1日3回（5:05／11:05／17:05 JST）、GitHub Actions で行います。
+- 天気の文言は天気コード表（`data/weather_codes.json`）から組み立てます。地点と区域の対応表は、`data/points.json`（気温）と `data/weekly_areas.json`（週間予報）です。
+- GitHub Actionsで1日3回（5時台・11時台・17時台 JST）更新します。
 
 ## 出典と免責
 
