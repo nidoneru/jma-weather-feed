@@ -59,8 +59,17 @@ _FMT_KA = re.compile(r"(晴れ|くもり|雨|雪|霧|霧雨|みぞれ)か(晴れ
 
 
 def format_wind_text(t):
-    # 風の文のつなぎの「後」を「のち」に置換（「後」は単独の要素として現れる）
-    return " ".join("のち" if tok == "後" else tok for tok in t.split(" "))
+    # 風の文のつなぎの「後」を「のち」に置換（「後」は単独の要素として現れる）。
+    # 「海上 では」の「では」は前の語にくっつける（2026-12-17）
+    out = []
+    for tok in t.split(" "):
+        if tok == "後":
+            tok = "のち"
+        if tok == "では" and out:
+            out[-1] += tok
+        else:
+            out.append(tok)
+    return " ".join(out)
 
 
 def format_weather_text(t):
