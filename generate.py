@@ -643,6 +643,7 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image:alt" content="天気予報フィード">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="note:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>{INDEX_CSS}</style>
