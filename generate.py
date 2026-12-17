@@ -635,7 +635,13 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nidoneru.github.io/jma-weather-feed/">
 <meta property="og:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:site_name" content="天気予報フィード">
+<meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>{INDEX_CSS}</style>
 <script data-goatcounter="https://jma-weather-feed.goatcounter.com/count"
