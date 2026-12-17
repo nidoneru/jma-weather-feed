@@ -633,6 +633,7 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:title" content="天気予報フィード">
 <meta property="og:description" content="気象庁の天気予報を、全国142地点ごとに iCal・RSS・JSON で配布するフィードです。短期予報と週間予報を統合した7日分を、Google カレンダーや Outlook カレンダー、RSS リーダーで受け取れます。">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://nidoneru.github.io/jma-weather-feed/">
 <meta property="og:url" content="https://nidoneru.github.io/jma-weather-feed/">
 <meta property="og:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <meta property="og:image:width" content="1200">
@@ -640,6 +641,7 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:image:type" content="image/png">
 <meta property="og:site_name" content="天気予報フィード">
 <meta property="og:locale" content="ja_JP">
+<meta property="og:image:alt" content="天気予報フィード">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <link rel="icon" type="image/png" href="favicon.png">
