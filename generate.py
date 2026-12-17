@@ -780,6 +780,8 @@ def main():
         f = ROOT / "data" / asset
         if f.exists():
             shutil.copy(f, out / asset)
+    (out / "unknown-codes.json").write_text(
+        json.dumps(sorted(data.unknown_codes)) + "\n", encoding="utf-8")
     print(f"generated {count} areas")
     if data.unknown_codes:
         print(f"WARN unknown weather codes: {sorted(data.unknown_codes)}", file=sys.stderr)
