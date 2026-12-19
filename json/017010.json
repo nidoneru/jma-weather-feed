@@ -1,0 +1,280 @@
+{
+ "area": {
+  "code": "017010",
+  "name": "渡島地方",
+  "office": "渡島・檜山地方"
+ },
+ "generated": "2026年12月20日 5時06分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "kind": "short",
+   "weatherCode": "210",
+   "weather": "くもり のち 時々 晴れ",
+   "wind": "西の風 やや強く のち 北の風 海上では 北西の風 強く",
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -2,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": "北の風 のち 西の風 渡島西部では のち 西の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 10
+    },
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -7,
+     "max": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": 0,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -1,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -3,
+     "max": 3
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-20T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-20T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -5,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-20T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-20T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-20T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-20T21:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T00:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -5,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T03:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 2,
+   "temp": -2,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2026-12-21T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "函館"
+  }
+ ]
+}

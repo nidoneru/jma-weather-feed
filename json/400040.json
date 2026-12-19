@@ -1,0 +1,280 @@
+{
+ "area": {
+  "code": "400040",
+  "name": "筑後地方",
+  "office": "福岡県"
+ },
+ "generated": "2026年12月20日 5時06分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "北東の風 のち 南の風 海上では はじめ 北東の風 やや強く",
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 80
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "久留米",
+     "min": 10,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "short",
+   "weatherCode": "313",
+   "weather": "雨 のち くもり",
+   "wind": "南の風 のち 北の風 海上では 北西の風 やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 50
+    },
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "久留米",
+     "min": 8,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "wind": null,
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "福岡",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "福岡",
+     "min": 7,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "福岡",
+     "min": 10,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "福岡",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "福岡",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-20T06:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "北東",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-20T09:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "北東",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-20T12:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-20T15:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "南西",
+   "windSpeed": 1,
+   "temp": 10,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-20T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-20T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 8,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T03:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T06:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T09:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "北西",
+   "windSpeed": 2,
+   "temp": 10,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 10,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 11,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南東",
+   "windSpeed": 1,
+   "temp": 9,
+   "tempPoint": "久留米"
+  },
+  {
+   "time": "2026-12-21T21:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": 8,
+   "tempPoint": "久留米"
+  }
+ ]
+}

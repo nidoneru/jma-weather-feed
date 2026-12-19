@@ -1,0 +1,280 @@
+{
+ "area": {
+  "code": "011000",
+  "name": "宗谷地方",
+  "office": "宗谷地方"
+ },
+ "generated": "2026年12月20日 5時06分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "kind": "short",
+   "weatherCode": "413",
+   "weather": "雪 のち くもり",
+   "wind": "西の風 はじめ 強く",
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 30
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -5,
+     "max": -5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "short",
+   "weatherCode": "215",
+   "weather": "くもり のち 一時 雪",
+   "wind": "西の風 のち やや強く",
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 20
+    },
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 30
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -6,
+     "max": -3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -3,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "wind": null,
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -1,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -5,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -5,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "wind": null,
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "稚内",
+     "min": -6,
+     "max": -2
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-20T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -9,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-20T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -8,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-20T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-20T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-20T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-20T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -3,
+   "tempPoint": "稚内"
+  },
+  {
+   "time": "2026-12-21T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -3,
+   "tempPoint": "稚内"
+  }
+ ]
+}

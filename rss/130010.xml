@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 東京地方</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><description>気象庁の天気予報（東京地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 20 Dec 2026 05:06:05 +0900</lastBuildDate><item><title>東京地方 12月20日（日）雨か雪 6℃｜10℃ 90%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261220</guid><pubDate>Sun, 20 Dec 2026 05:00:00 +0900</pubDate><description>天気：雨か雪
+降水確率：6-12時 80%｜12-18時 90%｜18-24時 90%
+風：北の風 ２３区西部では 北の風 やや強く
+気温：東京 最高6℃ 最低10℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月21日（月）雪か雨 のち 晴れ 6℃｜1℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261221</guid><pubDate>Mon, 21 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪か雨 のち 晴れ
+降水確率：0-6時 60%｜6-12時 50%｜12-18時 30%｜18-24時 10%
+風：北の風 ２３区西部では 北の風 やや強く
+気温：東京 最高6℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月22日（火）くもり 10℃｜2℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261222</guid><pubDate>Tue, 22 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：30%
+気温：東京 最高10℃ 最低2℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月23日（水）晴れ 時々 くもり 13℃｜2℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261223</guid><pubDate>Wed, 23 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：東京 最高13℃ 最低2℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月24日（木）くもり 時々 晴れ 12℃｜4℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261224</guid><pubDate>Thu, 24 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：東京 最高12℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月25日（金）くもり 一時 雨 12℃｜5℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261225</guid><pubDate>Fri, 25 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：東京 最高12℃ 最低5℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item><item><title>東京地方 12月26日（土）くもり 時々 晴れ 13℃｜4℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#130010</link><guid isPermaLink="false">130010-20261226</guid><pubDate>Sat, 26 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：東京 最高13℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月20日 5時06分</description></item></channel></rss>
