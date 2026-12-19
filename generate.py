@@ -20,6 +20,7 @@ JST = timezone(timedelta(hours=9))
 BASE = "https://nidoneru.github.io/jma-weather-feed"
 AREA_JSON = "https://www.jma.go.jp/bosai/common/const/area.json"
 FORECAST = "https://www.jma.go.jp/bosai/forecast/data/forecast/{}.json"
+VPFD = "https://www.jma.go.jp/bosai/jmatile/data/wdist/VPFD/{}.json"
 UA = {"User-Agent": "jma-weather-feed (https://github.com/nidoneru/jma-weather-feed)"}
 WEEKDAYS = "月火水木金土日"
 SOURCE_LINE = "出典：気象庁の天気予報データを加工して作成"
@@ -452,7 +453,37 @@ def render_rss(area_code, area_name, days, generated_str, gen_dt):
     )
 
 
-def render_json(area_code, area_name, office_name, days, generated_str):
+def fetch_three_hour(codes):
+    """地域時系列予報（3時間ごと）を全地点分並行取得する。失敗した地点は空リスト。"""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(code):
+        try:
+            d = fetch_json(VPFD.format(code))
+            ats = d["areaTimeSeries"]
+            pts = d.get("pointTimeSeries") or {}
+            temps = pts.get("temperature") or []
+            slots = []
+            for i, td in enumerate(ats["timeDefines"]):
+                wind = (ats.get("wind") or [{}] * len(ats["timeDefines"]))[i] or {}
+                slots.append({
+                    "time": td["dateTime"],
+                    "weather": (ats.get("weather") or [None] * len(ats["timeDefines"]))[i],
+                    "windDirection": wind.get("direction"),
+                    "windSpeed": wind.get("speed"),
+                    "temp": temps[i] if i < len(temps) else None,
+                    "tempPoint": pts.get("pointNameJP"),
+                })
+            return code, slots
+        except Exception as e:
+            print(f"WARN three-hour fetch failed {code}: {e}", file=sys.stderr)
+            return code, []
+
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        return dict(ex.map(one, codes))
+
+
+def render_json(area_code, area_name, office_name, days, generated_str, three_hour=None):
     out_days = []
     for day in days:
         out_days.append({
@@ -467,6 +498,7 @@ def render_json(area_code, area_name, office_name, days, generated_str):
         "area": {"code": area_code, "name": area_name, "office": office_name},
         "generated": generated_str, "source": SOURCE_LINE,
         "days": out_days,
+        "threeHour": three_hour or [],
     }, ensure_ascii=False, indent=1) + "\n"
 
 
@@ -643,7 +675,6 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image:alt" content="天気予報フィード">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="note:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>{INDEX_CSS}</style>
@@ -751,11 +782,6 @@ def render_opml(area, grouped):
     )
 
 
-SITEMAP_XML = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-               '<url><loc>https://nidoneru.github.io/jma-weather-feed/</loc></url>\n'
-               '</urlset>\n')
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -781,6 +807,8 @@ def main():
         if areas:
             grouped.append((oc, areas))
 
+    three_hour = fetch_three_hour(
+        [code for _oc, areas in grouped for code, _name in areas])
     sample = SAMPLE
     count = 0
     for oc, areas in grouped:
@@ -795,11 +823,10 @@ def main():
             (out / "rss" / f"{code}.xml").write_text(
                 render_rss(code, name, days, generated_str, gen_dt), encoding="utf-8")
             (out / "json" / f"{code}.json").write_text(
-                render_json(code, name, office_name, days, generated_str), encoding="utf-8")
+                render_json(code, name, office_name, days, generated_str, three_hour.get(code)), encoding="utf-8")
             count += 1
     (out / "index.html").write_text(render_index(area, grouped, sample, generated_str), encoding="utf-8")
     (out / "jma-weather-feed.opml").write_text(render_opml(area, grouped), encoding="utf-8")
-    (out / "sitemap.xml").write_text(SITEMAP_XML, encoding="utf-8")
     for asset in ("favicon.png", "gcal-short-route.png", "ogp.png"):
         f = ROOT / "data" / asset
         if f.exists():
