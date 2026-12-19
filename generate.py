@@ -736,7 +736,7 @@ def render_index(area, grouped, sample, generated_str):
 <p><strong>webcal</strong>：iCal の URL をカレンダーアプリで直接開くための、リンクの形式。押すと対応アプリが起動して、購読登録に進む。中身は iCal と同じ。</p>
 <p><strong>RSS</strong>：Really Simple Syndication の略。サイトの更新内容を配信するための形式で、このサイトでは予報を記事の形で配信している。RSS リーダーに登録すると更新分が届く。</p>
 <p><strong>OPML</strong>：Outline Processor Markup Language の略。RSS フィードの一覧をまとめて受け渡すための形式で、このサイトでは全地点の RSS を予報区ごとのフォルダに分けて1ファイルにまとめている。RSS リーダーに読み込ませると、全地点を一度に登録できる。</p>
-<p><strong>JSON</strong>：JavaScript Object Notation の略。プログラムがデータを読み取るための形式で、このサイトでは天気・気温・降水確率などをそのまま配布している。アプリや AI などに取り込める。</p>
+<p><strong>JSON</strong>：JavaScript Object Notation の略。プログラムがデータを読み取るための形式で、このサイトでは天気・気温・降水確率などをそのまま配布している。3時間ごとの天気・風向風速・気温も入っている。アプリや AI などに取り込める。</p>
 </section>
 <h2 class="sec">参考リンク（気象庁）</h2>
 <section class="card">
