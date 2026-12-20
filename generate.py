@@ -131,7 +131,7 @@ def parse_forecasts(area):
         try:
             fc = fetch_json(FORECAST.format(oc))
         except Exception:
-            continue  # 014030, 460040 は単独ファイルがなく、親ファイル側に含まれる
+            continue  # 014030（十勝）は014100、460040（奄美）は460100のファイルに区域として入っている
         rep_s, rep_w = fc[0], fc[1]
         ts = rep_s["timeSeries"]
         dates0 = [dstr(d) for d in ts[0]["timeDefines"]]
