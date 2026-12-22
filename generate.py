@@ -675,6 +675,7 @@ def render_index(area, grouped, sample, generated_str):
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image:alt" content="天気予報フィード">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="note:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nidoneru.github.io/jma-weather-feed/ogp.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>{INDEX_CSS}</style>
@@ -782,6 +783,11 @@ def render_opml(area, grouped):
     )
 
 
+SITEMAP_XML = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               '<url><loc>https://nidoneru.github.io/jma-weather-feed/</loc></url>\n'
+               '</urlset>\n')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -827,6 +833,7 @@ def main():
             count += 1
     (out / "index.html").write_text(render_index(area, grouped, sample, generated_str), encoding="utf-8")
     (out / "jma-weather-feed.opml").write_text(render_opml(area, grouped), encoding="utf-8")
+    (out / "sitemap.xml").write_text(SITEMAP_XML, encoding="utf-8")
     for asset in ("favicon.png", "gcal-short-route.png", "ogp.png"):
         f = ROOT / "data" / asset
         if f.exists():
