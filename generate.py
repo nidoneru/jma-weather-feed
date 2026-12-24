@@ -75,11 +75,11 @@ def format_wind_text(t):
 
 def format_detail_text(t):
     # 気象庁原文（weathers）の整形。全角スペースを半角にし、つなぎの「後」を「のち」にする。
-    # 助詞（から・まで・で・では・を伴う）は前後のスペースを省いてくっつける（2026-12-24）。
+    # 助詞（から・まで・で・では・を伴う・を伴い）は前後のスペースを省いてくっつける（2026-12-24）。
     toks = ["のち" if tok == "後" else tok for tok in t.replace("　", " ").split()]
     out = ""
     for tok in toks:
-        if not out or tok in ("から", "まで", "で", "では", "を伴う") or out.endswith(("から", "まで", "で", "では")):
+        if not out or tok in ("から", "まで", "で", "では", "を伴う", "を伴い") or out.endswith(("から", "まで", "で", "では", "を伴い")):
             out += tok
         else:
             out += " " + tok
