@@ -377,6 +377,8 @@ def day_lines(day, generated_str):
     lines = []
     if day["weather"]:
         lines.append(f"天気：{day['weather']}")
+    if day.get("detail") and day["detail"] != day["weather"]:
+        lines.append(f"詳細：{day['detail']}")
     if day["slots"]:
         lines.append("降水確率：" + "｜".join(f"{label} {v}%" for label, v in day["slots"]))
     elif day["pop"] is not None:
