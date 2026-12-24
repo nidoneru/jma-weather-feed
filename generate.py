@@ -87,7 +87,7 @@ def format_detail_text(t):
 
 def format_waves_text(t):
     # 波の高さ。全角数字を半角にし、つなぎの「後」を「のち」にする。
-    t = t.translate(str.maketrans("０１２３４５６７８９．", "0123456789."))
+    t = t.translate(str.maketrans("０１２３４５６７８９．", "0123456789.")).replace("メートル", "m")
     return " ".join("のち" if tok == "後" else tok for tok in t.replace("　", " ").split())
 
 
@@ -635,7 +635,7 @@ SAMPLE = (
         "詳細：くもり 朝から夕方雨 所により 昼過ぎから雷を伴い激しく 降る",
         "降水確率：0-6時 20%｜6-12時 90%｜12-18時 90%｜18-24時 20%",
         "風：北の風 海上では 北東の風 やや強く",
-        "波：1メートル のち 1.5メートル",
+        "波：1m のち 1.5m",
         "気温：東京 最高9℃ 最低2℃",
         SOURCE_LINE,
         f"更新：{SAMPLE_STAMP}",
