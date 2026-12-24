@@ -194,8 +194,9 @@ def parse_forecasts(area):
         wdates = [dstr(d) for d in tw[0]["timeDefines"]]
         for a in tw[0]["areas"]:
             e = weekly.setdefault(a["area"]["code"], {"weather": {}})
-            for d, c, p in zip(wdates, a.get("weatherCodes", []), a.get("pops", [])):
-                e["weather"][d] = (c, to_int(p))
+            for d, c, p, r in zip(wdates, a.get("weatherCodes", []), a.get("pops", []),
+                                  a.get("reliabilities", [""] * len(wdates))):
+                e["weather"][d] = (c, to_int(p), r or "")
         tdates = [dstr(d) for d in tw[1]["timeDefines"]]
         for a in tw[1]["areas"]:
             pc = a["area"]["code"]
@@ -340,12 +341,12 @@ def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
             days.append({
                 "date": d, "kind": "short", "code": code, "weather": data.weather_text(code),
                 "detail": s.get("detail", {}).get(d, ""),
-                "wind": s["wind"].get(d, ""), "waves": s.get("waves", {}).get(d, ""), "slots": slots,
+                "wind": s["wind"].get(d, ""), "waves": s.get("waves", {}).get(d, ""), "reliability": "", "slots": slots,
                 "pop": pop,
                 "temps": temps, "title_temps": tt,
             })
         else:
-            code, pop = w["weather"][d]
+            code, pop, reliability = w["weather"][d]
             winfo = data.weekly_areas[wcode]
             temps = []
             for pc in winfo["points"]:
@@ -355,7 +356,7 @@ def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
             days.append({
                 "date": d, "kind": "weekly", "code": code, "weather": data.weather_text(code),
                 "detail": "",
-                "wind": "", "waves": "", "slots": [], "pop": pop,
+                "wind": "", "waves": "", "reliability": reliability, "slots": [], "pop": pop,
                 "temps": temps, "title_temps": temps[0] if temps else None,
             })
     return days
@@ -405,6 +406,8 @@ def day_lines(day, generated_str):
                 seg += f" 最低{mn}℃"
             segs.append(seg)
         lines.append("気温：" + "｜".join(segs))
+    if day.get("reliability"):
+        lines.append(f"信頼度：{day['reliability']}")
     lines.append(SOURCE_LINE)
     lines.append(f"更新：{generated_str}")
     return lines
@@ -520,6 +523,7 @@ def render_json(area_code, area_name, office_name, days, generated_str, three_ho
             "weatherCode": day["code"], "weather": day["weather"],
             "weatherDetail": day.get("detail") or None,
             "wind": day["wind"] or None, "waves": day.get("waves") or None,
+            "reliability": day.get("reliability") or None,
             "pops": ([{"slot": label, "value": v} for label, v in day["slots"]] if day["slots"]
                      else ([{"value": day["pop"]}] if day["pop"] is not None else [])),
             "temps": [{"point": n, "min": mn, "max": mx} for n, mn, mx in day["temps"]],
