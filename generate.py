@@ -85,6 +85,12 @@ def format_detail_text(t):
             out += " " + tok
     return out
 
+def format_waves_text(t):
+    # 波の高さ。全角数字を半角にし、つなぎの「後」を「のち」にする。
+    t = t.translate(str.maketrans("０１２３４５６７８９．", "0123456789."))
+    return " ".join("のち" if tok == "後" else tok for tok in t.replace("　", " ").split())
+
+
 
 def format_weather_text(t):
     # 1. つなぎの「後」を「のち」に置換（直後が天気の語で始まる場合のみ。「午後」は対象外）
@@ -149,15 +155,17 @@ def parse_forecasts(area):
         ts = rep_s["timeSeries"]
         dates0 = [dstr(d) for d in ts[0]["timeDefines"]]
         for a in ts[0]["areas"]:
-            e = short.setdefault(a["area"]["code"], {"weather": {}, "detail": {}, "wind": {}, "pops": {}, "temps": {}})
+            e = short.setdefault(a["area"]["code"], {"weather": {}, "detail": {}, "wind": {}, "waves": {}, "pops": {}, "temps": {}})
             for d, c in zip(dates0, a.get("weatherCodes", [])):
                 e["weather"][d] = c
             for d, w in zip(dates0, a.get("weathers", [])):
                 e["detail"][d] = format_detail_text(w)
             for d, w in zip(dates0, a.get("winds", [])):
                 e["wind"][d] = format_wind_text(w.replace("　", " ").strip())
+            for d, w in zip(dates0, a.get("waves", [])):
+                e["waves"][d] = format_waves_text(w)
         for a in ts[1]["areas"]:
-            e = short.setdefault(a["area"]["code"], {"weather": {}, "detail": {}, "wind": {}, "pops": {}, "temps": {}})
+            e = short.setdefault(a["area"]["code"], {"weather": {}, "detail": {}, "wind": {}, "waves": {}, "pops": {}, "temps": {}})
             for td, v in zip(ts[1]["timeDefines"], a.get("pops", [])):
                 iv = to_int(v)
                 if iv is None:
@@ -332,7 +340,7 @@ def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
             days.append({
                 "date": d, "kind": "short", "code": code, "weather": data.weather_text(code),
                 "detail": s.get("detail", {}).get(d, ""),
-                "wind": s["wind"].get(d, ""), "slots": slots,
+                "wind": s["wind"].get(d, ""), "waves": s.get("waves", {}).get(d, ""), "slots": slots,
                 "pop": pop,
                 "temps": temps, "title_temps": tt,
             })
@@ -347,7 +355,7 @@ def build_days(data: Data, area_code, short, weekly, temps_all, wtemps):
             days.append({
                 "date": d, "kind": "weekly", "code": code, "weather": data.weather_text(code),
                 "detail": "",
-                "wind": "", "slots": [], "pop": pop,
+                "wind": "", "waves": "", "slots": [], "pop": pop,
                 "temps": temps, "title_temps": temps[0] if temps else None,
             })
     return days
@@ -385,6 +393,8 @@ def day_lines(day, generated_str):
         lines.append(f"降水確率：{day['pop']}%")
     if day["wind"]:
         lines.append(f"風：{day['wind']}")
+    if day.get("waves"):
+        lines.append(f"波：{day['waves']}")
     if day["temps"]:
         segs = []
         for name, mn, mx in day["temps"]:
@@ -509,7 +519,7 @@ def render_json(area_code, area_name, office_name, days, generated_str, three_ho
             "date": day["date"], "kind": day["kind"],
             "weatherCode": day["code"], "weather": day["weather"],
             "weatherDetail": day.get("detail") or None,
-            "wind": day["wind"] or None,
+            "wind": day["wind"] or None, "waves": day.get("waves") or None,
             "pops": ([{"slot": label, "value": v} for label, v in day["slots"]] if day["slots"]
                      else ([{"value": day["pop"]}] if day["pop"] is not None else [])),
             "temps": [{"point": n, "min": mn, "max": mx} for n, mn, mx in day["temps"]],
