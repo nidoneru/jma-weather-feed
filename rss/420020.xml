@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 北部</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><description>気象庁の天気予報（北部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>北部 12月27日（日）雪 のち くもり 6℃｜6℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：くもり 昼前まで時々 雪 所により 昼過ぎから雨で雷を伴う
+降水確率：6-12時 50%｜12-18時 40%｜18-24時 40%
+風：北西の風 海上では 北西の風 やや強く
+波：3m のち 2.5m
+気温：佐世保 最高6℃ 最低6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月28日（月）くもり 一時 雨 11℃｜3℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+詳細：くもり 明け方まで雨 所により 昼過ぎまで雷を伴う
+降水確率：0-6時 60%｜6-12時 20%｜12-18時 20%｜18-24時 20%
+風：西の風 海上では 西の風 やや強く
+波：2.5m
+気温：佐世保 最高11℃ 最低3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月29日（火）くもり 12℃｜5℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：30%
+気温：長崎 最高12℃ 最低5℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月30日（水）晴れ 時々 くもり 11℃｜5℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：長崎 最高11℃ 最低5℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月31日（木）くもり 一時 雨 14℃｜7℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：70%
+気温：長崎 最高14℃ 最低7℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 1月1日（金）くもり 一時 雨か雪 12℃｜3℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨か雪
+降水確率：50%
+気温：長崎 最高12℃ 最低3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 1月2日（土）くもり 一時 雪か雨 6℃｜2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#420020</link><guid isPermaLink="false">420020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪か雨
+降水確率：50%
+気温：長崎 最高6℃ 最低2℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

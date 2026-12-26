@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "012020",
+  "name": "留萌地方",
+  "office": "上川・留萌地方"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪でふぶく",
+   "wind": "西の風 やや強く",
+   "waves": "3m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 60
+    },
+    {
+     "slot": "12-18時",
+     "value": 60
+    },
+    {
+     "slot": "18-24時",
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "留萌",
+     "min": -4,
+     "max": -5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪でふぶく",
+   "wind": "西の風 やや強く のち 東の風",
+   "waves": "2.5m のち 2m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 50
+    },
+    {
+     "slot": "6-12時",
+     "value": 40
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "留萌",
+     "min": -6,
+     "max": -4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "旭川",
+     "min": -10,
+     "max": -4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "旭川",
+     "min": -10,
+     "max": -7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "旭川",
+     "min": -11,
+     "max": -4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "旭川",
+     "min": -7,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "旭川",
+     "min": -8,
+     "max": -4
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -6,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -7,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -7,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "東",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "東",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "東",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "留萌"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "留萌"
+  }
+ ]
+}

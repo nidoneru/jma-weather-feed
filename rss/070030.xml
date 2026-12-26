@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 会津</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><description>気象庁の天気予報（会津）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>会津 12月27日（日）くもり 時々 晴れ 1℃｜1℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+詳細：くもり 時々 晴れ 所により 夜遅く 雪
+降水確率：6-12時 10%｜12-18時 10%｜18-24時 20%
+風：西の風 日中 北の風
+気温：若松 最高1℃ 最低1℃｜田島 最高0℃ 最低0℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 12月28日（月）くもり 時々 雪 6℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+詳細：くもり 朝晩 雪
+降水確率：0-6時 50%｜6-12時 20%｜12-18時 20%｜18-24時 70%
+風：北西の風 のち 西の風
+気温：若松 最高6℃ 最低-3℃｜田島 最高6℃ 最低-7℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 12月29日（火）くもり 時々 雪か雨 4℃｜0℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：70%
+気温：若松 最高4℃ 最低0℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 12月30日（水）くもり 時々 雪 2℃｜-2℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：若松 最高2℃ 最低-2℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 12月31日（木）くもり 時々 晴れ 4℃｜-3℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：若松 最高4℃ 最低-3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 1月1日（金）くもり 時々 雨か雪 4℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨か雪
+降水確率：70%
+気温：若松 最高4℃ 最低-3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>会津 1月2日（土）くもり 時々 雪 1℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#070030</link><guid isPermaLink="false">070030-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：若松 最高1℃ 最低-3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

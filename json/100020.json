@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "100020",
+  "name": "北部",
+  "office": "群馬県"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": "晴れ 時々 くもり",
+   "wind": "北の風 日中 南の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": 0,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": "晴れ 朝晩 くもり 所により 夜遅く 雪",
+   "wind": "北の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -6,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -3,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -4,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "207",
+   "weather": "くもり 時々 雨か雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -3,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "みなかみ",
+     "min": -4,
+     "max": 2
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -9,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -5,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -2,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -5,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -5,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -6,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 3,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 4,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "みなかみ"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "みなかみ"
+  }
+ ]
+}

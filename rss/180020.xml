@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 嶺南</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><description>気象庁の天気予報（嶺南）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>嶺南 12月27日（日）雪 時々止む 4℃｜4℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 時々止む
+詳細：雪 昼過ぎから時々 くもり 所により 雷を伴う
+降水確率：6-12時 70%｜12-18時 50%｜18-24時 50%
+風：西の風 やや強く のち 南の風 海上では 西の風 強く
+波：6m のち 4m うねり を伴う
+気温：敦賀 最高4℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 12月28日（月）くもり 時々 雨か雪 9℃｜1℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨か雪
+詳細：くもり 朝晩 雨か雪 所により 雷を伴う
+降水確率：0-6時 50%｜6-12時 20%｜12-18時 30%｜18-24時 50%
+風：南の風 やや強く
+波：3m
+気温：敦賀 最高9℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 12月29日（火）くもり 時々 雨か雪 7℃｜4℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨か雪
+降水確率：80%
+気温：福井 最高7℃ 最低4℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 12月30日（水）くもり 時々 雪か雨 5℃｜0℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：70%
+気温：福井 最高5℃ 最低0℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 12月31日（木）くもり 一時 雨 10℃｜0℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：福井 最高10℃ 最低0℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 1月1日（金）くもり 時々 雨か雪 9℃｜0℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨か雪
+降水確率：70%
+気温：福井 最高9℃ 最低0℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>嶺南 1月2日（土）くもり 時々 雪 4℃｜0℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#180020</link><guid isPermaLink="false">180020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：福井 最高4℃ 最低0℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

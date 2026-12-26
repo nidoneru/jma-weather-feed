@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 沿岸</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><description>気象庁の天気予報（沿岸）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>沿岸 12月27日（日）雪 のち くもり 0℃｜0℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：雪 夜 くもり
+降水確率：6-12時 50%｜12-18時 50%｜18-24時 40%
+風：北西の風 海上では 西の風 やや強く
+波：3m のち 2m
+気温：秋田 最高0℃ 最低0℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 12月28日（月）雪か雨 5℃｜-3℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪か雨
+詳細：雪か雨 所により 明け方から夜のはじめ頃 雷を伴う
+降水確率：0-6時 50%｜6-12時 80%｜12-18時 80%｜18-24時 60%
+風：東の風 のち 南西の風 やや強く 海上では 南西の風 強く
+波：2m のち 4m
+気温：秋田 最高5℃ 最低-3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 12月29日（火）くもり 時々 雪 4℃｜-1℃ 80%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：80%
+気温：秋田 最高4℃ 最低-1℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 12月30日（水）くもり 時々 雪 2℃｜-1℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：秋田 最高2℃ 最低-1℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 12月31日（木）くもり 一時 雪 4℃｜-2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：秋田 最高4℃ 最低-2℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 1月1日（金）くもり 時々 雪か雨 4℃｜-1℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：70%
+気温：秋田 最高4℃ 最低-1℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>沿岸 1月2日（土）くもり 時々 雪 2℃｜-1℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#050010</link><guid isPermaLink="false">050010-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：60%
+気温：秋田 最高2℃ 最低-1℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

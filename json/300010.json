@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "300010",
+  "name": "北部",
+  "office": "和歌山県"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": "くもり 時々 晴れ 紀北では朝まで雪",
+   "wind": "西の風 やや強く 海上では 西の風 強く",
+   "waves": "2m のち 1.5m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 6,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "111",
+   "weather": "晴れ のち くもり",
+   "weatherDetail": "晴れ 夕方からくもり 紀北では夜遅く 雪か雨",
+   "wind": "西の風 海上では 西の風 やや強く",
+   "waves": "1.5m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 2,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 5,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 4,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 4,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 4,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "和歌山",
+     "min": 2,
+     "max": 7
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 5,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 6,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 5,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 5,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 4,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "東",
+   "windSpeed": 2,
+   "temp": 3,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 2,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 4,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 8,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 9,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 7,
+   "tempPoint": "和歌山"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "東",
+   "windSpeed": 2,
+   "temp": 7,
+   "tempPoint": "和歌山"
+  }
+ ]
+}

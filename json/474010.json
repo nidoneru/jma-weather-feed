@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "474010",
+  "name": "石垣島地方",
+  "office": "八重山地方"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "210",
+   "weather": "くもり のち 時々 晴れ",
+   "weatherDetail": "くもり 昼過ぎから時々 晴れ 所により 朝まで雨",
+   "wind": "北の風 強く のち やや強く",
+   "waves": "5m のち 3m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 17,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": "晴れ 朝晩 くもり",
+   "wind": "北の風 のち 北東の風",
+   "waves": "3m のち 1.5m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 0
+    },
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 13,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 18,
+     "max": 23
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 20,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 21,
+     "max": 26
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 17,
+     "max": 24
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "石垣島",
+     "min": 15,
+     "max": 18
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 5,
+   "temp": 14,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 5,
+   "temp": 15,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 16,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 16,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 15,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 15,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 16,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 19,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 19,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 18,
+   "tempPoint": "石垣島"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北東",
+   "windSpeed": 3,
+   "temp": 17,
+   "tempPoint": "石垣島"
+  }
+ ]
+}

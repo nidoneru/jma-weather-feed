@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 北部</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><description>気象庁の天気予報（北部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>北部 12月27日（日）雪 のち くもり 0℃｜0℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：雪 昼過ぎからくもり 所により 朝まで雷を伴う
+降水確率：6-12時 70%｜12-18時 40%｜18-24時 30%
+風：西の風
+気温：庄原 最高0℃ 最低0℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月28日（月）くもり 時々 雪か雨 4℃｜-6℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：0-6時 50%｜6-12時 50%｜12-18時 50%｜18-24時 50%
+風：北西の風 のち 西の風
+気温：庄原 最高4℃ 最低-6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月29日（火）くもり 7℃｜-2℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：庄原 最高7℃ 最低-2℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月30日（水）くもり 7℃｜-3℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：庄原 最高7℃ 最低-3℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 12月31日（木）くもり 一時 雨 7℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：70%
+気温：庄原 最高7℃ 最低-3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 1月1日（金）くもり 時々 雪か雨 7℃｜-4℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：70%
+気温：庄原 最高7℃ 最低-4℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>北部 1月2日（土）くもり 時々 雪 3℃｜-4℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#340020</link><guid isPermaLink="false">340020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：庄原 最高3℃ 最低-4℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

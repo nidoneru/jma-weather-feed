@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 阿蘇地方</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><description>気象庁の天気予報（阿蘇地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>阿蘇地方 12月27日（日）雪 のち くもり 1℃｜1℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：くもり 夕方まで時々 雪 所により 昼前まで雷を伴う
+降水確率：6-12時 40%｜12-18時 40%｜18-24時 20%
+風：西の風
+気温：阿蘇乙姫 最高1℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 12月28日（月）くもり 6℃｜-4℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+詳細：くもり 所により 朝まで雪で雷を伴う
+降水確率：0-6時 20%｜6-12時 30%｜12-18時 20%｜18-24時 20%
+風：南西の風
+気温：阿蘇乙姫 最高6℃ 最低-4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 12月29日（火）くもり 時々 晴れ 12℃｜2℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：20%
+気温：熊本 最高12℃ 最低2℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 12月30日（水）晴れ 時々 くもり 12℃｜1℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：熊本 最高12℃ 最低1℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 12月31日（木）くもり 一時 雨 13℃｜3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：70%
+気温：熊本 最高13℃ 最低3℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 1月1日（金）くもり 一時 雨か雪 12℃｜1℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨か雪
+降水確率：50%
+気温：熊本 最高12℃ 最低1℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>阿蘇地方 1月2日（土）くもり 一時 雪か雨 6℃｜0℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#430020</link><guid isPermaLink="false">430020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪か雨
+降水確率：50%
+気温：熊本 最高6℃ 最低0℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

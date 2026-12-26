@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（内陸）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:050020-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:雪 のち くもり -2℃｜-2℃ 50%
+DESCRIPTION:天気：雪 のち くもり\n詳細：雪 夜 くもり\n降
+ 水確率：6-12時 50%｜12-18時 50%｜18-24時 40%\n風：東の風 日
+ 中 西の風\n気温：横手 最高-2℃ 最低-2℃｜鷹巣 最高0℃
+  最低0℃\n出典：気象庁の天気予報データを加工して作
+ 成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:雪か雨 4℃｜-6℃ 80%
+DESCRIPTION:天気：雪か雨\n詳細：雪か雨 所により 明け方
+ から夜のはじめ頃 雷を伴う\n降水確率：0-6時 50%｜6-12時
+  80%｜12-18時 80%｜18-24時 60%\n風：東の風 のち 西の風\n気
+ 温：横手 最高4℃ 最低-6℃｜鷹巣 最高3℃ 最低-5℃\n出
+ 典：気象庁の天気予報データを加工して作成\n更新：202
+ 6年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 時々 雪 4℃｜-1℃ 80%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：80%\n気温：秋
+ 田 最高4℃ 最低-1℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:くもり 時々 雪 2℃｜-1℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：秋
+ 田 最高2℃ 最低-1℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 一時 雪 4℃｜-2℃ 50%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：50%\n気温：秋
+ 田 最高4℃ 最低-2℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 時々 雪か雨 4℃｜-1℃ 70%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：70%\n気温
+ ：秋田 最高4℃ 最低-1℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:050020-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり 時々 雪 2℃｜-1℃ 60%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：60%\n気温：秋
+ 田 最高2℃ 最低-1℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+END:VCALENDAR

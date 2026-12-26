@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "471030",
+  "name": "久米島",
+  "office": "沖縄本島地方"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "210",
+   "weather": "くもり のち 時々 晴れ",
+   "weatherDetail": "くもり 昼過ぎから時々 晴れ 所により 昼前まで雨",
+   "wind": "北の風 強く のち 北西の風",
+   "waves": "4m のち 3m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "久米島",
+     "min": 15,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "100",
+   "weather": "晴れ",
+   "weatherDetail": "晴れ",
+   "wind": "北西の風 のち 北の風",
+   "waves": "2.5m のち 1.5m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 0
+    },
+    {
+     "slot": "6-12時",
+     "value": 0
+    },
+    {
+     "slot": "12-18時",
+     "value": 0
+    },
+    {
+     "slot": "18-24時",
+     "value": 0
+    }
+   ],
+   "temps": [
+    {
+     "point": "久米島",
+     "min": 12,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "那覇",
+     "min": 15,
+     "max": 21
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "那覇",
+     "min": 16,
+     "max": 22
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "那覇",
+     "min": 18,
+     "max": 24
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "那覇",
+     "min": 16,
+     "max": 23
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "那覇",
+     "min": 13,
+     "max": 17
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 5,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 5,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 14,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 4,
+   "temp": 14,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 15,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 3,
+   "temp": 17,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 3,
+   "temp": 17,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 15,
+   "tempPoint": "久米島"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": 14,
+   "tempPoint": "久米島"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "200010",
+  "name": "北部",
+  "office": "長野県"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": "くもり 時々 晴れ 所により 雪",
+   "wind": "南の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 30
+    },
+    {
+     "slot": "12-18時",
+     "value": 30
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": 2,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "215",
+   "weather": "くもり のち 一時 雪",
+   "weatherDetail": "くもり 時々 晴れ 夜遅く 雪",
+   "wind": "南の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 20
+    },
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -4,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "270",
+   "weather": "くもり 時々 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -1,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -3,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -4,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "207",
+   "weather": "くもり 時々 雨か雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -2,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "長野",
+     "min": -3,
+     "max": 2
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -6,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": -1,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": 1,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -1,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 3,
+   "temp": 5,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 2,
+   "tempPoint": "長野"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": 1,
+   "tempPoint": "長野"
+  }
+ ]
+}

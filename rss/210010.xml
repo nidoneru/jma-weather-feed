@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 美濃地方</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><description>気象庁の天気予報（美濃地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>美濃地方 12月27日（日）くもり 時々 雪 6℃｜6℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+詳細：くもり 時々 雪 所により 夕方まで雷を伴う
+降水確率：6-12時 60%｜12-18時 50%｜18-24時 30%
+風：西の風
+気温：岐阜 最高6℃ 最低6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 12月28日（月）晴れ のち くもり 8℃｜-1℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ のち くもり
+詳細：晴れ 昼前からくもり 山地では昼過ぎから雪で雷を伴う
+降水確率：0-6時 10%｜6-12時 10%｜12-18時 20%｜18-24時 30%
+風：南の風
+気温：岐阜 最高8℃ 最低-1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 12月29日（火）くもり 9℃｜3℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：岐阜 最高9℃ 最低3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 12月30日（水）くもり 9℃｜1℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：岐阜 最高9℃ 最低1℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 12月31日（木）くもり 一時 雨 10℃｜1℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：50%
+気温：岐阜 最高10℃ 最低1℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 1月1日（金）くもり 時々 雨か雪 10℃｜1℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雨か雪
+降水確率：70%
+気温：岐阜 最高10℃ 最低1℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>美濃地方 1月2日（土）くもり 時々 雪か雨 7℃｜0℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#210010</link><guid isPermaLink="false">210010-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：60%
+気温：岐阜 最高7℃ 最低0℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

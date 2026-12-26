@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 中部</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><description>気象庁の天気予報（中部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>中部 12月27日（日）雪 のち くもり 4℃｜4℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：雪 夜 くもり 所により 雷を伴う
+降水確率：6-12時 50%｜12-18時 50%｜18-24時 30%
+風：西の風 やや強く のち 東の風
+波：1.5m のち 0.5m
+気温：山口 最高4℃ 最低4℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 12月28日（月）雪 のち 雨 7℃｜1℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 のち 雨
+詳細：雪 昼過ぎから雨 所により 雷を伴う
+降水確率：0-6時 60%｜6-12時 50%｜12-18時 60%｜18-24時 60%
+風：東の風 のち 西の風 海上では 西の風 やや強く
+波：0.5m のち 1m
+気温：山口 最高7℃ 最低1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 12月29日（火）くもり 11℃｜6℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：30%
+気温：下関 最高11℃ 最低6℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 12月30日（水）晴れ 時々 くもり 10℃｜5℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：晴れ 時々 くもり
+降水確率：20%
+気温：下関 最高10℃ 最低5℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 12月31日（木）くもり 一時 雨 12℃｜6℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：70%
+気温：下関 最高12℃ 最低6℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 1月1日（金）くもり 一時 雨か雪 12℃｜2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨か雪
+降水確率：50%
+気温：下関 最高12℃ 最低2℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>中部 1月2日（土）くもり 一時 雪か雨 6℃｜2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#350020</link><guid isPermaLink="false">350020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪か雨
+降水確率：50%
+気温：下関 最高6℃ 最低2℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

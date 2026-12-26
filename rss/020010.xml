@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 津軽</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><description>気象庁の天気予報（津軽）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>津軽 12月27日（日）雪 時々止む -1℃｜-1℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 時々止む
+詳細：雪 夕方から時々 くもり
+降水確率：6-12時 60%｜12-18時 40%｜18-24時 40%
+風：南西の風 日中 西の風 海上では 西の風 強く
+波：3m
+気温：青森 最高-1℃ 最低-1℃｜深浦 最高-1℃ 最低-1℃｜弘前 最高-1℃ 最低-1℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 12月28日（月）雪 時々止む 2℃｜-5℃ 90%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：雪 時々止む
+詳細：雪 朝晩 くもり
+降水確率：0-6時 50%｜6-12時 60%｜12-18時 90%｜18-24時 40%
+風：南の風 のち 西の風 海上では のち 西の風 強く
+波：2m のち 3m
+気温：青森 最高2℃ 最低-5℃｜深浦 最高4℃ 最低-3℃｜弘前 最高2℃ 最低-5℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 12月29日（火）くもり 時々 雪 2℃｜-2℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：青森 最高2℃ 最低-2℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 12月30日（水）くもり 時々 雪 -1℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：青森 最高-1℃ 最低-3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 12月31日（木）くもり 一時 雪 3℃｜-3℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：青森 最高3℃ 最低-3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 1月1日（金）くもり 時々 雪か雨 3℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：70%
+気温：青森 最高3℃ 最低-3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>津軽 1月2日（土）くもり 時々 雪 1℃｜-3℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#020010</link><guid isPermaLink="false">020010-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：60%
+気温：青森 最高1℃ 最低-3℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

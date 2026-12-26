@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 日高地方</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><description>気象庁の天気予報（日高地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 05:11:37 +0900</lastBuildDate><item><title>日高地方 12月27日（日）くもり 時々 晴れ -3℃｜-3℃ 20%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20261227</guid><pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+詳細：くもり 時々 晴れ 所により 朝から雪
+降水確率：6-12時 10%｜12-18時 10%｜18-24時 20%
+風：北の風 のち 西の風 やや強く
+波：2.5m
+気温：浦河 最高-3℃ 最低-3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 12月28日（月）くもり 時々 雪か雨 3℃｜-5℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20261228</guid><pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：0-6時 20%｜6-12時 30%｜12-18時 50%｜18-24時 50%
+風：北の風 のち 西の風 やや強く 海上では のち 西の風 強く
+波：2m のち 2.5m
+気温：浦河 最高3℃ 最低-5℃
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 12月29日（火）くもり 0℃｜-5℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20261229</guid><pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：室蘭 最高0℃ 最低-5℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 12月30日（水）くもり -3℃｜-6℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20261230</guid><pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：室蘭 最高-3℃ 最低-6℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 12月31日（木）くもり 3℃｜-6℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20261231</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：室蘭 最高3℃ 最低-6℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 1月1日（金）くもり 時々 雪か雨 4℃｜-3℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20270101</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪か雨
+降水確率：60%
+気温：室蘭 最高4℃ 最低-3℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item><item><title>日高地方 1月2日（土）くもり 一時 雪 -1℃｜-5℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#015020</link><guid isPermaLink="false">015020-20270102</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：室蘭 最高-1℃ 最低-5℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2026年12月27日 5時11分</description></item></channel></rss>

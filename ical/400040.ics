@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（筑後地方）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:400040-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:雪 のち くもり 6℃｜6℃ 50%
+DESCRIPTION:天気：雪 のち くもり\n詳細：くもり 夕方まで
+ 時々 雪 所により 雷を伴う\n降水確率：6-12時 50%｜12-18
+ 時 30%｜18-24時 30%\n風：南の風 のち 北の風\n波：1m のち 
+ 0.5m\n気温：久留米 最高6℃ 最低6℃\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:くもり 一時 雪か雨 11℃｜2℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n詳細：くもり 明け
+ 方まで雪か雨 所により 雷を伴う\n降水確率：0-6時 50%｜
+ 6-12時 40%｜12-18時 10%｜18-24時 10%\n風：北の風 のち 南の
+ 風\n波：0.5m\n気温：久留米 最高11℃ 最低2℃\n出典：気
+ 象庁の天気予報データを加工して作成\n更新：2026年12月
+ 27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 12℃｜6℃ 30%
+DESCRIPTION:天気：くもり\n降水確率：30%\n気温：福岡 最高1
+ 2℃ 最低6℃\n信頼度：A\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:晴れ 時々 くもり 11℃｜5℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 福岡 最高11℃ 最低5℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 一時 雨 13℃｜5℃ 70%
+DESCRIPTION:天気：くもり 一時 雨\n降水確率：70%\n気温：福
+ 岡 最高13℃ 最低5℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 一時 雨か雪 12℃｜2℃ 50%
+DESCRIPTION:天気：くもり 一時 雨か雪\n降水確率：50%\n気温
+ ：福岡 最高12℃ 最低2℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:400040-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり 一時 雪か雨 7℃｜2℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：50%\n気温
+ ：福岡 最高7℃ 最低2℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+END:VCALENDAR

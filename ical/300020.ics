@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（南部）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:300020-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:晴れ 時々 くもり 7℃｜7℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n詳細：晴れ 時々 くも
+ り 田辺・西牟婁では朝まで雪\n降水確率：6-12時 20%｜12-
+ 18時 10%｜18-24時 10%\n風：西の風 やや強く のち 北の風 
+ 海上では 西の風 強く\n波：3m のち 1.5m\n気温：潮岬 最
+ 高7℃ 最低7℃\n出典：気象庁の天気予報データを加工し
+ て作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:晴れ 時々 くもり 12℃｜4℃ 10%
+DESCRIPTION:天気：晴れ 時々 くもり\n詳細：晴れ 朝晩 くも
+ り\n降水確率：0-6時 0%｜6-12時 0%｜12-18時 0%｜18-24時 10%\n
+ 風：北の風 のち 西の風 やや強く 海上では 西の風 強
+ く\n波：1.5m のち 2m\n気温：潮岬 最高12℃ 最低4℃\n出典
+ ：気象庁の天気予報データを加工して作成\n更新：2026
+ 年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 時々 晴れ 11℃｜5℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 和歌山 最高11℃ 最低5℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:晴れ 時々 くもり 10℃｜4℃ 10%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：10%\n気温：
+ 和歌山 最高10℃ 最低4℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 一時 雨 14℃｜4℃ 60%
+DESCRIPTION:天気：くもり 一時 雨\n降水確率：60%\n気温：和
+ 歌山 最高14℃ 最低4℃\n信頼度：B\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 一時 雨 15℃｜4℃ 60%
+DESCRIPTION:天気：くもり 一時 雨\n降水確率：60%\n気温：和
+ 歌山 最高15℃ 最低4℃\n信頼度：C\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:300020-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり 7℃｜2℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：和歌山 最
+ 高7℃ 最低2℃\n信頼度：B\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+END:VCALENDAR

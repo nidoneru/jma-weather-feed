@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（北部）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:200010-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:くもり 時々 晴れ 2℃｜2℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n詳細：くもり 時々 晴
+ れ 所により 雪\n降水確率：6-12時 30%｜12-18時 30%｜18-24時
+  20%\n風：南の風\n気温：長野 最高2℃ 最低2℃\n出典：気
+ 象庁の天気予報データを加工して作成\n更新：2026年12月
+ 27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:くもり のち 一時 雪 5℃｜-4℃ 50%
+DESCRIPTION:天気：くもり のち 一時 雪\n詳細：くもり 時々
+  晴れ 夜遅く 雪\n降水確率：0-6時 20%｜6-12時 10%｜12-18時 
+ 20%｜18-24時 50%\n風：南の風\n気温：長野 最高5℃ 最低-4
+ ℃\n出典：気象庁の天気予報データを加工して作成\n更
+ 新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 時々 雪か雨 4℃｜-1℃ 70%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：70%\n気温
+ ：長野 最高4℃ 最低-1℃\n信頼度：B\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:くもり 時々 雪 3℃｜-3℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：長
+ 野 最高3℃ 最低-3℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 5℃｜-4℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：長野 最高5
+ ℃ 最低-4℃\n信頼度：B\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 時々 雨か雪 7℃｜-2℃ 70%
+DESCRIPTION:天気：くもり 時々 雨か雪\n降水確率：70%\n気温
+ ：長野 最高7℃ 最低-2℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり 時々 雪 2℃｜-3℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：長
+ 野 最高2℃ 最低-3℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+END:VCALENDAR

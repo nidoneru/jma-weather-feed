@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "160020",
+  "name": "西部",
+  "office": "富山県"
+ },
+ "generated": "2026年12月27日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪 所により 雷を伴う",
+   "wind": "南西の風 のち やや強く 海上では 南西の風 強く",
+   "waves": "2m のち 1.5m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 80
+    },
+    {
+     "slot": "12-18時",
+     "value": 80
+    },
+    {
+     "slot": "18-24時",
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "伏木",
+     "min": 4,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "weatherCode": "402",
+   "weather": "雪 時々止む",
+   "weatherDetail": "雪か雨 明け方から昼前 くもり 所により 雷を伴う",
+   "wind": "南西の風 日中 やや強く 海上では 南西の風 強く",
+   "waves": "1m のち 1.5m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 60
+    },
+    {
+     "slot": "6-12時",
+     "value": 40
+    },
+    {
+     "slot": "12-18時",
+     "value": 70
+    },
+    {
+     "slot": "18-24時",
+     "value": 90
+    }
+   ],
+   "temps": [
+    {
+     "point": "伏木",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "weatherCode": "207",
+   "weather": "くもり 時々 雨か雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "富山",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "weatherCode": "270",
+   "weather": "くもり 時々 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "富山",
+     "min": 1,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "富山",
+     "min": 1,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "weatherCode": "207",
+   "weather": "くもり 時々 雨か雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "富山",
+     "min": 1,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "富山",
+     "min": 1,
+     "max": 4
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2026-12-27T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-27T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南西",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-27T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南西",
+   "windSpeed": 2,
+   "temp": 4,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-27T15:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 2,
+   "temp": 2,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-27T18:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-27T21:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 4,
+   "temp": 2,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T00:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 3,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 3,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T12:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 4,
+   "temp": 7,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T15:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 4,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T18:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 4,
+   "tempPoint": "伏木"
+  },
+  {
+   "time": "2026-12-28T21:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "南西",
+   "windSpeed": 2,
+   "temp": 5,
+   "tempPoint": "伏木"
+  }
+ ]
+}

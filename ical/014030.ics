@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（十勝地方）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:014030-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:晴れ 時々 くもり -4℃｜-4℃ 10%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：6-12時 10%｜
+ 12-18時 10%｜18-24時 10%\n風：西の風 のち 北西の風 海上で
+ は 西の風 やや強く\n波：2.5m のち 2m\n気温：帯広 最高-4
+ ℃ 最低-4℃\n出典：気象庁の天気予報データを加工して
+ 作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:くもり のち 雪 -7℃｜-18℃ 50%
+DESCRIPTION:天気：くもり のち 雪\n詳細：くもり 昼過ぎか
+ ら雪\n降水確率：0-6時 10%｜6-12時 30%｜12-18時 50%｜18-24時 
+ 50%\n風：北の風 海上では のち 南西の風 強く\n波：2m\n
+ 気温：帯広 最高-7℃ 最低-18℃\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 時々 晴れ -1℃｜-9℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 釧路 最高-1℃ 最低-9℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:くもり 時々 晴れ -3℃｜-12℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 釧路 最高-3℃ 最低-12℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 時々 晴れ -2℃｜-14℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 釧路 最高-2℃ 最低-14℃\n信頼度：B\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 時々 雪か雨 3℃｜-8℃ 60%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：60%\n気温
+ ：釧路 最高3℃ 最低-8℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014030-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:晴れ 時々 くもり 0℃｜-7℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 釧路 最高0℃ 最低-7℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+END:VCALENDAR

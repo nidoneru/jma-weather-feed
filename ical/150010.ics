@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（下越）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:150010-20261227@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:くもり 時々 雪 3℃｜3℃ 50%
+DESCRIPTION:天気：くもり 時々 雪\n詳細：くもり 朝晩 雪 
+ 所により 雷を伴う\n降水確率：6-12時 50%｜12-18時 30%｜18-
+ 24時 50%\n風：南東の風 のち 北の風\n波：3m のち 2m うね
+ り を伴う\n気温：新潟 最高3℃ 最低3℃｜津川 最高2℃ 
+ 最低2℃\n出典：気象庁の天気予報データを加工して作
+ 成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20261228@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:雪 時々止む 8℃｜-1℃ 90%
+DESCRIPTION:天気：雪 時々止む\n詳細：雪か雨 昼前まで時
+ 々 くもり 所により 雷を伴う\n降水確率：0-6時 80%｜6-12
+ 時 90%｜12-18時 90%｜18-24時 80%\n風：南の風 のち 南西の風
+  やや強く 海上では 南西の風 強く\n波：2m のち 4m\n気温
+ ：新潟 最高8℃ 最低-1℃｜津川 最高6℃ 最低-4℃\n出典
+ ：気象庁の天気予報データを加工して作成\n更新：2026
+ 年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20261229@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:くもり 時々 雪か雨 7℃｜2℃ 80%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：80%\n気温
+ ：新潟 最高7℃ 最低2℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20261230@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:くもり 時々 雪 4℃｜2℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：新
+ 潟 最高4℃ 最低2℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20261231@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり 9℃｜0℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：新潟 最高9
+ ℃ 最低0℃\n信頼度：C\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20270101@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり 時々 雨か雪 8℃｜0℃ 70%
+DESCRIPTION:天気：くもり 時々 雨か雪\n降水確率：70%\n気温
+ ：新潟 最高8℃ 最低0℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2026年12月27日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:150010-20270102@jma-weather-feed
+DTSTAMP:20261226T201137Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり 時々 雪 4℃｜0℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：新
+ 潟 最高4℃ 最低0℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2026年12月27日 5時11分
+END:VEVENT
+END:VCALENDAR
