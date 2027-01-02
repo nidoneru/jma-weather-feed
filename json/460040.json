@@ -1,0 +1,311 @@
+{
+ "area": {
+  "code": "460040",
+  "name": "奄美地方",
+  "office": "奄美地方"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": "くもり 所により 夕方まで雨",
+   "wind": "北西の風 はじめ やや強く",
+   "waves": "3m のち 2m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 15,
+     "max": 15
+    },
+    {
+     "point": "沖永良部",
+     "min": 17,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": "くもり",
+   "wind": "北西の風 のち 西の風",
+   "waves": "1.5m のち 1m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 10
+    },
+    {
+     "slot": "6-12時",
+     "value": 10
+    },
+    {
+     "slot": "12-18時",
+     "value": 10
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 12,
+     "max": 17
+    },
+    {
+     "point": "沖永良部",
+     "min": 13,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 12,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "202",
+   "weather": "くもり 一時 雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 13,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 12,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "名瀬",
+     "min": 10,
+     "max": 17
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 4,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 13,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": 12,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 2,
+   "temp": 13,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 17,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 17,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 15,
+   "tempPoint": "名瀬"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 14,
+   "tempPoint": "名瀬"
+  }
+ ]
+}

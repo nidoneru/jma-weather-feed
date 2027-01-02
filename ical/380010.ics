@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（中予）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:380010-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:くもり 6℃｜6℃ 20%
+DESCRIPTION:天気：くもり\n詳細：くもり 所により 夕方ま
+ で雪\n降水確率：6-12時 20%｜12-18時 20%｜18-24時 10%\n風：
+ 西の風 やや強く のち 北の風 海上では 西の風 強く\n波
+ ：1.5m のち 0.5m\n気温：松山 最高6℃ 最低6℃\n出典：気
+ 象庁の天気予報データを加工して作成\n更新：2027年1月3
+ 日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:くもり のち 雨か雪 10℃｜1℃ 50%
+DESCRIPTION:天気：くもり のち 雨か雪\n詳細：くもり 時々 
+ 晴れ 夜 雨か雪 所により 雷を伴う\n降水確率：0-6時 10%
+ ｜6-12時 0%｜12-18時 30%｜18-24時 50%\n風：北の風 のち 西の
+ 風 海上では 南西の風 やや強く\n波：0.5m のち 1m\n気温
+ ：松山 最高10℃ 最低1℃\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 8℃｜3℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：松山 最高8
+ ℃ 最低3℃\n信頼度：B\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 9℃｜2℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：松山 最高9
+ ℃ 最低2℃\n信頼度：B\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 一時 雪か雨 7℃｜3℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：50%\n気温
+ ：松山 最高7℃ 最低3℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 時々 晴れ 8℃｜2℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 松山 最高8℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:380010-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:晴れ 時々 くもり 10℃｜4℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 松山 最高10℃ 最低4℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

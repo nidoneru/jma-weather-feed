@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（最上）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:060040-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:雪 -1℃｜-1℃ 90%
+DESCRIPTION:天気：雪\n詳細：雪でふぶく\n降水確率：6-12時 
+ 90%｜12-18時 80%｜18-24時 70%\n風：北西の風 やや強く\n気温
+ ：新庄 最高-1℃ 最低-1℃\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:雪 0℃｜-3℃ 80%
+DESCRIPTION:天気：雪\n降水確率：0-6時 70%｜6-12時 80%｜12-18
+ 時 60%｜18-24時 70%\n風：北西の風 のち 北の風\n気温：新
+ 庄 最高0℃ 最低-3℃\n出典：気象庁の天気予報データを
+ 加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 時々 雪 2℃｜-3℃ 80%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：80%\n気温：山
+ 形 最高2℃ 最低-3℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 時々 雪 2℃｜-4℃ 80%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：80%\n気温：山
+ 形 最高2℃ 最低-4℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 時々 雪 2℃｜-3℃ 80%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：80%\n気温：山
+ 形 最高2℃ 最低-3℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 時々 雪か雨 3℃｜-3℃ 70%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：70%\n気温
+ ：山形 最高3℃ 最低-3℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:060040-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 一時 雪か雨 5℃｜-2℃ 70%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：70%\n気温
+ ：山形 最高5℃ 最低-2℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+END:VCALENDAR

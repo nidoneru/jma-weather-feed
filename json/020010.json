@@ -1,0 +1,321 @@
+{
+ "area": {
+  "code": "020010",
+  "name": "津軽",
+  "office": "青森県"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪",
+   "wind": "西の風 海上では 西の風 強く",
+   "waves": "5m のち 4m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 60
+    },
+    {
+     "slot": "12-18時",
+     "value": 60
+    },
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -3,
+     "max": -3
+    },
+    {
+     "point": "深浦",
+     "min": -1,
+     "max": -2
+    },
+    {
+     "point": "弘前",
+     "min": -3,
+     "max": -3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "413",
+   "weather": "雪 のち くもり",
+   "weatherDetail": "雪 昼過ぎからくもり",
+   "wind": "西の風 海上では はじめ 西の風 強く",
+   "waves": "4m のち 2m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 60
+    },
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 30
+    },
+    {
+     "slot": "18-24時",
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -3,
+     "max": -1
+    },
+    {
+     "point": "深浦",
+     "min": -2,
+     "max": 0
+    },
+    {
+     "point": "弘前",
+     "min": -5,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -3,
+     "max": 1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -3,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -4,
+     "max": 1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -3,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "青森",
+     "min": -1,
+     "max": 3
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -1,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -1,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 3,
+   "temp": -2,
+   "tempPoint": "青森"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "青森"
+  }
+ ]
+}

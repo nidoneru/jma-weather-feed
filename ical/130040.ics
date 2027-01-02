@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（小笠原諸島）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:130040-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:くもり 21℃｜21℃ 20%
+DESCRIPTION:天気：くもり\n降水確率：6-12時 20%｜12-18時 20%
+ ｜18-24時 20%\n風：北西の風 やや強く\n波：4m のち 3m う
+ ねり を伴う\n気温：父島 最高21℃ 最低21℃\n出典：気象
+ 庁の天気予報データを加工して作成\n更新：2027年1月3日
+  5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:くもり のち 時々 晴れ 21℃｜17℃ 20%
+DESCRIPTION:天気：くもり のち 時々 晴れ\n詳細：くもり 昼
+ 過ぎから時々 晴れ\n降水確率：0-6時 20%｜6-12時 20%｜12-18
+ 時 10%｜18-24時 10%\n風：北西の風 のち 北の風\n波：3m う
+ ねり を伴う\n気温：父島 最高21℃ 最低17℃\n出典：気象
+ 庁の天気予報データを加工して作成\n更新：2027年1月3日
+  5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 時々 晴れ 23℃｜17℃ 20%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：20%\n気温：
+ 父島 最高23℃ 最低17℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 23℃｜18℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：父島 最高2
+ 3℃ 最低18℃\n信頼度：B\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 一時 雨 23℃｜19℃ 60%
+DESCRIPTION:天気：くもり 一時 雨\n降水確率：60%\n気温：父
+ 島 最高23℃ 最低19℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 22℃｜18℃ 30%
+DESCRIPTION:天気：くもり\n降水確率：30%\n気温：父島 最高2
+ 2℃ 最低18℃\n信頼度：A\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:130040-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 時々 晴れ 21℃｜16℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 父島 最高21℃ 最低16℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

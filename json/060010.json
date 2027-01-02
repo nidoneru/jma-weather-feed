@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "060010",
+  "name": "村山",
+  "office": "山形県"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪",
+   "wind": "西の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 70
+    },
+    {
+     "slot": "12-18時",
+     "value": 60
+    },
+    {
+     "slot": "18-24時",
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": 1,
+     "max": 1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "400",
+   "weather": "雪",
+   "weatherDetail": "雪",
+   "wind": "南西の風 のち 南の風",
+   "waves": null,
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 50
+    },
+    {
+     "slot": "6-12時",
+     "value": 70
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -4,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -3,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -4,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 80
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -3,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "270",
+   "weather": "くもり 時々 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -3,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "山形",
+     "min": -2,
+     "max": 5
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南西",
+   "windSpeed": 2,
+   "temp": -2,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 0,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 1,
+   "temp": 0,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南西",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南西",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -4,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "東",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 1,
+   "temp": 0,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "東",
+   "windSpeed": 1,
+   "temp": 0,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南東",
+   "windSpeed": 1,
+   "temp": -3,
+   "tempPoint": "山形"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "南",
+   "windSpeed": 1,
+   "temp": -2,
+   "tempPoint": "山形"
+  }
+ ]
+}

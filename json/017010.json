@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "017010",
+  "name": "渡島地方",
+  "office": "渡島・檜山地方"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "413",
+   "weather": "雪 のち くもり",
+   "weatherDetail": "雪でふぶく 夜 くもり",
+   "wind": "西の風 はじめ やや強く 海上では 西の風 強く",
+   "waves": "5m のち 4m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 40
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -2,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": "くもり 明け方まで雪",
+   "wind": "西の風 渡島西部では はじめ 西の風 強く",
+   "waves": "4m のち 2m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 30
+    },
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -7,
+     "max": -3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -6,
+     "max": -1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -7,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -6,
+     "max": -1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -6,
+     "max": 1
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "函館",
+     "min": -4,
+     "max": 1
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -6,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -5,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -5,
+   "tempPoint": "函館"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北",
+   "windSpeed": 2,
+   "temp": -6,
+   "tempPoint": "函館"
+  }
+ ]
+}

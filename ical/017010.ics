@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（渡島地方）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:017010-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:雪 のち くもり -2℃｜-2℃ 50%
+DESCRIPTION:天気：雪 のち くもり\n詳細：雪でふぶく 夜 く
+ もり\n降水確率：6-12時 50%｜12-18時 40%｜18-24時 20%\n風：
+ 西の風 はじめ やや強く 海上では 西の風 強く\n波：5m 
+ のち 4m\n気温：函館 最高-2℃ 最低-2℃\n出典：気象庁の
+ 天気予報データを加工して作成\n更新：2027年1月3日 5時1
+ 1分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:くもり 一時 雪 -3℃｜-7℃ 30%
+DESCRIPTION:天気：くもり 一時 雪\n詳細：くもり 明け方ま
+ で雪\n降水確率：0-6時 30%｜6-12時 20%｜12-18時 20%｜18-24時 
+ 20%\n風：西の風 渡島西部では はじめ 西の風 強く\n波：
+ 4m のち 2m\n気温：函館 最高-3℃ 最低-7℃\n出典：気象庁
+ の天気予報データを加工して作成\n更新：2027年1月3日 5
+ 時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 一時 雪 -1℃｜-6℃ 40%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：40%\n気温：函
+ 館 最高-1℃ 最低-6℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり -2℃｜-7℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：函館 最高-
+ 2℃ 最低-7℃\n信頼度：C\n出典：気象庁の天気予報デー
+ タを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 一時 雪 -1℃｜-6℃ 40%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：40%\n気温：函
+ 館 最高-1℃ 最低-6℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 一時 雪 1℃｜-6℃ 50%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：50%\n気温：函
+ 館 最高1℃ 最低-6℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:017010-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 一時 雪 1℃｜-4℃ 40%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：40%\n気温：函
+ 館 最高1℃ 最低-4℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

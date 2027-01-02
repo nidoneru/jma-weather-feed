@@ -1,0 +1,321 @@
+{
+ "area": {
+  "code": "340010",
+  "name": "南部",
+  "office": "広島県"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": "くもり 朝晩 晴れ 広島・呉では昼過ぎまで雪",
+   "wind": "西の風 日中 やや強く",
+   "waves": "1m のち 0.5m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 20
+    },
+    {
+     "slot": "18-24時",
+     "value": 10
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 6,
+     "max": 6
+    },
+    {
+     "point": "福山",
+     "min": 7,
+     "max": 7
+    },
+    {
+     "point": "呉",
+     "min": 6,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "218",
+   "weather": "くもり のち 雨か雪",
+   "weatherDetail": "くもり 夕方から雨か雪 所により 雷を伴う",
+   "wind": "西の風 日中 やや強く",
+   "waves": "0.5m のち 1m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 10
+    },
+    {
+     "slot": "6-12時",
+     "value": 20
+    },
+    {
+     "slot": "12-18時",
+     "value": 50
+    },
+    {
+     "slot": "18-24時",
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 0,
+     "max": 9
+    },
+    {
+     "point": "福山",
+     "min": -2,
+     "max": 10
+    },
+    {
+     "point": "呉",
+     "min": 1,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "201",
+   "weather": "くもり 時々 晴れ",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 1,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "101",
+   "weather": "晴れ 時々 くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "広島",
+     "min": 2,
+     "max": 10
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 2,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 5,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 4,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 3,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 2,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": 1,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南西",
+   "windSpeed": 3,
+   "temp": 1,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 7,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 8,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 6,
+   "tempPoint": "広島"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 5,
+   "tempPoint": "広島"
+  }
+ ]
+}

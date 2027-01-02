@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 北部</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><description>気象庁の天気予報（北部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 03 Jan 2027 05:11:06 +0900</lastBuildDate><item><title>北部 1月3日（日）雪 のち くもり 0℃｜0℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270103</guid><pubDate>Sun, 03 Jan 2027 05:00:00 +0900</pubDate><description>天気：雪 のち くもり
+詳細：雪 夕方からくもり
+降水確率：6-12時 60%｜12-18時 50%｜18-24時 40%
+風：北の風
+気温：長野 最高0℃ 最低0℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月4日（月）くもり 2℃｜-7℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270104</guid><pubDate>Mon, 04 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり
+詳細：くもり 昼前から昼過ぎ 晴れ 所により 雪
+降水確率：0-6時 30%｜6-12時 20%｜12-18時 20%｜18-24時 40%
+風：南の風
+気温：長野 最高2℃ 最低-7℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月5日（火）くもり 時々 雪 2℃｜-3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270105</guid><pubDate>Tue, 05 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：長野 最高2℃ 最低-3℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月6日（水）くもり 一時 雪 3℃｜-4℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270106</guid><pubDate>Wed, 06 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：長野 最高3℃ 最低-4℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月7日（木）くもり 時々 雪 2℃｜-4℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270107</guid><pubDate>Thu, 07 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：70%
+気温：長野 最高2℃ 最低-4℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月8日（金）くもり 3℃｜-5℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270108</guid><pubDate>Fri, 08 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：長野 最高3℃ 最低-5℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>北部 1月9日（土）くもり 一時 雪 4℃｜-3℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#200010</link><guid isPermaLink="false">200010-20270109</guid><pubDate>Sat, 09 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：長野 最高4℃ 最低-3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item></channel></rss>

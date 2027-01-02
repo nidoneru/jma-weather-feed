@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "320030",
+  "name": "隠岐",
+  "office": "島根県"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "270",
+   "weather": "くもり 時々 雪か雨",
+   "weatherDetail": "くもり 時々 雪か雨",
+   "wind": "西の風 やや強く",
+   "waves": "5m のち 4m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 40
+    },
+    {
+     "slot": "18-24時",
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "西郷",
+     "min": 4,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "203",
+   "weather": "くもり 時々 雨",
+   "weatherDetail": "くもり 朝から夕方 雨 所により 朝から雷を伴う",
+   "wind": "西の風 のち やや強く",
+   "waves": "3m うねり を伴う",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 40
+    },
+    {
+     "slot": "6-12時",
+     "value": 70
+    },
+    {
+     "slot": "12-18時",
+     "value": 60
+    },
+    {
+     "slot": "18-24時",
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "西郷",
+     "min": 1,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "松江",
+     "min": 2,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "松江",
+     "min": 1,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "270",
+   "weather": "くもり 時々 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "A",
+   "pops": [
+    {
+     "value": 70
+    }
+   ],
+   "temps": [
+    {
+     "point": "松江",
+     "min": 1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "260",
+   "weather": "くもり 一時 雪か雨",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "松江",
+     "min": 1,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "200",
+   "weather": "くもり",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "松江",
+     "min": 3,
+     "max": 8
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 0,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 2,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 3,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 3,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 2,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 1,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "雨または雪",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": 1,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 3,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 6,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "雨",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 6,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 5,
+   "tempPoint": "西郷"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 4,
+   "temp": 4,
+   "tempPoint": "西郷"
+  }
+ ]
+}

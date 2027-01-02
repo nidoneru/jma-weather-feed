@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 石狩地方</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><description>気象庁の天気予報（石狩地方）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 03 Jan 2027 05:11:06 +0900</lastBuildDate><item><title>石狩地方 1月3日（日）雪 時々止む -2℃｜-2℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270103</guid><pubDate>Sun, 03 Jan 2027 05:00:00 +0900</pubDate><description>天気：雪 時々止む
+詳細：雪 時々 くもり
+降水確率：6-12時 50%｜12-18時 40%｜18-24時 30%
+風：北西の風 はじめ やや強く 海上では 北西の風 強く
+波：5m のち 3m
+気温：札幌 最高-2℃ 最低-2℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月4日（月）くもり 一時 雪 -2℃｜-6℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270104</guid><pubDate>Mon, 04 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+詳細：くもり 朝から昼前 雪
+降水確率：0-6時 30%｜6-12時 40%｜12-18時 30%｜18-24時 20%
+風：西の風 石狩北部では 北西の風 やや強く
+波：3m のち 1.5m
+気温：札幌 最高-2℃ 最低-6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月5日（火）くもり 時々 雪 -2℃｜-8℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270105</guid><pubDate>Tue, 05 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 雪
+降水確率：60%
+気温：札幌 最高-2℃ 最低-8℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月6日（水）くもり 一時 雪 -3℃｜-8℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270106</guid><pubDate>Wed, 06 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：60%
+気温：札幌 最高-3℃ 最低-8℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月7日（木）くもり 一時 雪 -2℃｜-9℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270107</guid><pubDate>Thu, 07 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：40%
+気温：札幌 最高-2℃ 最低-9℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月8日（金）くもり 一時 雪 0℃｜-8℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270108</guid><pubDate>Fri, 08 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：札幌 最高0℃ 最低-8℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>石狩地方 1月9日（土）くもり 一時 雪 0℃｜-5℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#016010</link><guid isPermaLink="false">016010-20270109</guid><pubDate>Sat, 09 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪
+降水確率：50%
+気温：札幌 最高0℃ 最低-5℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item></channel></rss>

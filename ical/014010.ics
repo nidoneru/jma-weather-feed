@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（根室地方）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:014010-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:くもり 時々 晴れ -3℃｜-3℃ 10%
+DESCRIPTION:天気：くもり 時々 晴れ\n詳細：くもり 時々 晴
+ れ 所により 雪でふぶく\n降水確率：6-12時 10%｜12-18時 10
+ %｜18-24時 10%\n風：西の風 やや強く 海上では 北西の風 
+ 非常に強く\n波：7m のち 6m うねり を伴う\n気温：根室 
+ 最高-3℃ 最低-3℃\n出典：気象庁の天気予報データを加
+ 工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:晴れ 時々 くもり -4℃｜-7℃ 10%
+DESCRIPTION:天気：晴れ 時々 くもり\n詳細：晴れ 時々 くも
+ り 所により 昼過ぎまで雪でふぶく\n降水確率：0-6時 10%
+ ｜6-12時 10%｜12-18時 10%｜18-24時 10%\n風：西の風 はじめ 
+ やや強く 海上では 北西の風 強く\n波：5m のち 3m うね
+ り を伴う\n気温：根室 最高-4℃ 最低-7℃\n出典：気象庁
+ の天気予報データを加工して作成\n更新：2027年1月3日 5
+ 時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:晴れ 時々 くもり -2℃｜-14℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 釧路 最高-2℃ 最低-14℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:晴れ 時々 くもり -2℃｜-13℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 釧路 最高-2℃ 最低-13℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 時々 晴れ -2℃｜-14℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 釧路 最高-2℃ 最低-14℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:晴れ 時々 くもり -1℃｜-13℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 釧路 最高-1℃ 最低-13℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:014010-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 時々 晴れ 1℃｜-10℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 釧路 最高1℃ 最低-10℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

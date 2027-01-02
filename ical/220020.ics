@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（伊豆）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:220020-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:晴れ 9℃｜9℃ 0%
+DESCRIPTION:天気：晴れ\n降水確率：6-12時 0%｜12-18時 0%｜18-2
+ 4時 0%\n風：西の風 強く のち やや強く\n波：4m のち 3m\n
+ 気温：網代 最高9℃ 最低9℃｜石廊崎 最高8℃ 最低8℃\n
+ 出典：気象庁の天気予報データを加工して作成\n更新：
+ 2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:晴れ 10℃｜3℃ 0%
+DESCRIPTION:天気：晴れ\n降水確率：0-6時 0%｜6-12時 0%｜12-18
+ 時 0%｜18-24時 0%\n風：西の風 やや強く 伊豆南では 西の
+ 風 強く\n波：2.5m のち 1.5m\n気温：網代 最高10℃ 最低3℃
+ ｜石廊崎 最高10℃ 最低5℃\n出典：気象庁の天気予報デ
+ ータを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:晴れ 時々 くもり 11℃｜2℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 静岡 最高11℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:晴れ 時々 くもり 11℃｜2℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 静岡 最高11℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 時々 晴れ 11℃｜3℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 静岡 最高11℃ 最低3℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:晴れ 時々 くもり 11℃｜2℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 静岡 最高11℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:220020-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:晴れ 時々 くもり 12℃｜2℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 静岡 最高12℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

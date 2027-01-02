@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>天気予報フィード 西部</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><description>気象庁の天気予報（西部）。出典：気象庁の天気予報データを加工して作成しています。</description><language>ja</language><lastBuildDate>Sun, 03 Jan 2027 05:11:06 +0900</lastBuildDate><item><title>西部 1月3日（日）くもり 6℃｜6℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270103</guid><pubDate>Sun, 03 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり
+詳細：くもり 所により 昼過ぎまで雪か雨
+降水確率：6-12時 40%｜12-18時 40%｜18-24時 20%
+風：西の風 日中 北西の風 海上では 北西の風 やや強く
+波：3m うねり を伴う ただし 瀬戸内側 では 1.5m のち 0.5m
+気温：下関 最高6℃ 最低6℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月4日（月）くもり のち 雨 8℃｜3℃ 70%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270104</guid><pubDate>Mon, 04 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり のち 雨
+詳細：くもり 昼前から雨 所により 朝から雷を伴う
+降水確率：0-6時 30%｜6-12時 50%｜12-18時 70%｜18-24時 60%
+風：西の風 海上では 西の風 やや強く
+波：2m うねり を伴う ただし 瀬戸内側 では 0.5m のち 1m
+気温：下関 最高8℃ 最低3℃
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月5日（火）くもり 9℃｜4℃ 40%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270105</guid><pubDate>Tue, 05 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり
+降水確率：40%
+気温：下関 最高9℃ 最低4℃
+信頼度：B
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月6日（水）くもり 一時 雨 7℃｜4℃ 60%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270106</guid><pubDate>Wed, 06 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雨
+降水確率：60%
+気温：下関 最高7℃ 最低4℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月7日（木）くもり 一時 雪か雨 7℃｜3℃ 50%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270107</guid><pubDate>Thu, 07 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 一時 雪か雨
+降水確率：50%
+気温：下関 最高7℃ 最低3℃
+信頼度：C
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月8日（金）くもり 時々 晴れ 8℃｜3℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270108</guid><pubDate>Fri, 08 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：下関 最高8℃ 最低3℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item><item><title>西部 1月9日（土）くもり 時々 晴れ 10℃｜6℃ 30%</title><link>https://nidoneru.github.io/jma-weather-feed/#350010</link><guid isPermaLink="false">350010-20270109</guid><pubDate>Sat, 09 Jan 2027 05:00:00 +0900</pubDate><description>天気：くもり 時々 晴れ
+降水確率：30%
+気温：下関 最高10℃ 最低6℃
+信頼度：A
+出典：気象庁の天気予報データを加工して作成
+更新：2027年1月3日 5時11分</description></item></channel></rss>

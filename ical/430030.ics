@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（天草・芦北地方）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:430030-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:くもり 8℃｜8℃ 20%
+DESCRIPTION:天気：くもり\n詳細：くもり 所により 朝まで
+ 雨か雪\n降水確率：6-12時 20%｜12-18時 10%｜18-24時 10%\n風
+ ：北西の風 のち 北の風 天草地方では 北西の風 やや強
+ く\n波：2m のち 1m ただし 芦北地方 では 1m のち 0.5m\n気
+ 温：牛深 最高8℃ 最低8℃\n出典：気象庁の天気予報デ
+ ータを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:くもり 12℃｜4℃ 20%
+DESCRIPTION:天気：くもり\n詳細：くもり 所により 昼過ぎ
+ から雨\n降水確率：0-6時 10%｜6-12時 10%｜12-18時 20%｜18-24
+ 時 20%\n風：西の風 のち やや強く\n波：1m のち 1.5m ただ
+ し 芦北地方 では 0.5m のち 1m\n気温：牛深 最高12℃ 最低
+ 4℃\n出典：気象庁の天気予報データを加工して作成\n更
+ 新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 時々 晴れ 9℃｜2℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 熊本 最高9℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 9℃｜2℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：熊本 最高9
+ ℃ 最低2℃\n信頼度：C\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 一時 雪か雨 6℃｜1℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：50%\n気温
+ ：熊本 最高6℃ 最低1℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 時々 晴れ 8℃｜0℃ 30%
+DESCRIPTION:天気：くもり 時々 晴れ\n降水確率：30%\n気温：
+ 熊本 最高8℃ 最低0℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:430030-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:晴れ 時々 くもり 11℃｜2℃ 20%
+DESCRIPTION:天気：晴れ 時々 くもり\n降水確率：20%\n気温：
+ 熊本 最高11℃ 最低2℃\n信頼度：A\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,301 @@
+{
+ "area": {
+  "code": "016010",
+  "name": "石狩地方",
+  "office": "石狩・空知・後志地方"
+ },
+ "generated": "2027年1月3日 5時11分",
+ "source": "出典：気象庁の天気予報データを加工して作成",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "weatherCode": "402",
+   "weather": "雪 時々止む",
+   "weatherDetail": "雪 時々 くもり",
+   "wind": "北西の風 はじめ やや強く 海上では 北西の風 強く",
+   "waves": "5m のち 3m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "6-12時",
+     "value": 50
+    },
+    {
+     "slot": "12-18時",
+     "value": 40
+    },
+    {
+     "slot": "18-24時",
+     "value": 30
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -2,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "short",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": "くもり 朝から昼前 雪",
+   "wind": "西の風 石狩北部では 北西の風 やや強く",
+   "waves": "3m のち 1.5m",
+   "reliability": null,
+   "pops": [
+    {
+     "slot": "0-6時",
+     "value": 30
+    },
+    {
+     "slot": "6-12時",
+     "value": 40
+    },
+    {
+     "slot": "12-18時",
+     "value": 30
+    },
+    {
+     "slot": "18-24時",
+     "value": 20
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -6,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "weekly",
+   "weatherCode": "205",
+   "weather": "くもり 時々 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -8,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "B",
+   "pops": [
+    {
+     "value": 60
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -8,
+     "max": -3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 40
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -9,
+     "max": -2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -8,
+     "max": 0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "weekly",
+   "weatherCode": "204",
+   "weather": "くもり 一時 雪",
+   "weatherDetail": null,
+   "wind": null,
+   "waves": null,
+   "reliability": "C",
+   "pops": [
+    {
+     "value": 50
+    }
+   ],
+   "temps": [
+    {
+     "point": "札幌",
+     "min": -5,
+     "max": 0
+    }
+   ]
+  }
+ ],
+ "threeHour": [
+  {
+   "time": "2027-01-03T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-03T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-03T12:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-03T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -3,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-03T18:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-03T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "北西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T00:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 3,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T03:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T06:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -5,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T09:00:00+09:00",
+   "weather": "雪",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T12:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T15:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "西",
+   "windSpeed": 2,
+   "temp": -3,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T18:00:00+09:00",
+   "weather": "晴れ",
+   "windDirection": "南",
+   "windSpeed": 2,
+   "temp": -4,
+   "tempPoint": "札幌"
+  },
+  {
+   "time": "2027-01-04T21:00:00+09:00",
+   "weather": "くもり",
+   "windDirection": "南東",
+   "windSpeed": 2,
+   "temp": -6,
+   "tempPoint": "札幌"
+  }
+ ]
+}

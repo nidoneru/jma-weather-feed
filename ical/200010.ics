@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（北部）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:200010-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:雪 のち くもり 0℃｜0℃ 60%
+DESCRIPTION:天気：雪 のち くもり\n詳細：雪 夕方からくも
+ り\n降水確率：6-12時 60%｜12-18時 50%｜18-24時 40%\n風：北
+ の風\n気温：長野 最高0℃ 最低0℃\n出典：気象庁の天気
+ 予報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:くもり 2℃｜-7℃ 40%
+DESCRIPTION:天気：くもり\n詳細：くもり 昼前から昼過ぎ 
+ 晴れ 所により 雪\n降水確率：0-6時 30%｜6-12時 20%｜12-18
+ 時 20%｜18-24時 40%\n風：南の風\n気温：長野 最高2℃ 最低
+ -7℃\n出典：気象庁の天気予報データを加工して作成\n
+ 更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 時々 雪 2℃｜-3℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：長
+ 野 最高2℃ 最低-3℃\n信頼度：B\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 一時 雪 3℃｜-4℃ 50%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：50%\n気温：長
+ 野 最高3℃ 最低-4℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 時々 雪 2℃｜-4℃ 70%
+DESCRIPTION:天気：くもり 時々 雪\n降水確率：70%\n気温：長
+ 野 最高2℃ 最低-4℃\n信頼度：A\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 3℃｜-5℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：長野 最高3
+ ℃ 最低-5℃\n信頼度：B\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:200010-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 一時 雪 4℃｜-3℃ 50%
+DESCRIPTION:天気：くもり 一時 雪\n降水確率：50%\n気温：長
+ 野 最高4℃ 最低-3℃\n信頼度：C\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR

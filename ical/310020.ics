@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nidoneru//jma-weather-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天気予報フィード（中・西部）
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:310020-20270103@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:雪 時々止む 4℃｜4℃ 50%
+DESCRIPTION:天気：雪 時々止む\n詳細：雪 昼過ぎから時々 
+ くもり\n降水確率：6-12時 50%｜12-18時 50%｜18-24時 50%\n風
+ ：西の風 やや強く のち 南西の風\n波：5m のち 3m うね
+ り を伴う\n気温：米子 最高4℃ 最低4℃\n出典：気象庁
+ の天気予報データを加工して作成\n更新：2027年1月3日 5
+ 時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270104@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:雪 時々止む 6℃｜0℃ 60%
+DESCRIPTION:天気：雪 時々止む\n詳細：雪か雨 昼前まで時
+ 々 くもり 所により 昼過ぎから雷を伴う\n降水確率：0-6
+ 時 50%｜6-12時 50%｜12-18時 60%｜18-24時 60%\n風：南の風 海
+ 上では 南西の風 やや強く\n波：3m のち 2.5m うねり を伴
+ う\n気温：米子 最高6℃ 最低0℃\n出典：気象庁の天気予
+ 報データを加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270105@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:くもり 一時 雪か雨 6℃｜1℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：50%\n気温
+ ：鳥取 最高6℃ 最低1℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270106@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:くもり 一時 雪か雨 7℃｜1℃ 60%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：60%\n気温
+ ：鳥取 最高7℃ 最低1℃\n信頼度：B\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270107@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり 時々 雪か雨 5℃｜0℃ 70%
+DESCRIPTION:天気：くもり 時々 雪か雨\n降水確率：70%\n気温
+ ：鳥取 最高5℃ 最低0℃\n信頼度：A\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270108@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 一時 雪か雨 7℃｜0℃ 50%
+DESCRIPTION:天気：くもり 一時 雪か雨\n降水確率：50%\n気温
+ ：鳥取 最高7℃ 最低0℃\n信頼度：C\n出典：気象庁の天
+ 気予報データを加工して作成\n更新：2027年1月3日 5時11
+ 分
+END:VEVENT
+BEGIN:VEVENT
+UID:310020-20270109@jma-weather-feed
+DTSTAMP:20270102T201106Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり 9℃｜2℃ 40%
+DESCRIPTION:天気：くもり\n降水確率：40%\n気温：鳥取 最高9
+ ℃ 最低2℃\n信頼度：B\n出典：気象庁の天気予報データ
+ を加工して作成\n更新：2027年1月3日 5時11分
+END:VEVENT
+END:VCALENDAR
